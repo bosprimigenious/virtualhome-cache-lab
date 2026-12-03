@@ -20,7 +20,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import ProxyHandler, Request, build_opener, urlopen
 
-PROMPT_VERSION = "vh-cache-prompt-v1"
+PROMPT_VERSION = "vh-cache-prompt-v2"
 
 # Salient object classes used in the course dataset summary_slots.
 SALIENT_CLASSES: tuple[str, ...] = (
@@ -47,11 +47,12 @@ LOCATION_PROMPT = """Task: Report the location of the target object from the Vir
 
 Target object class: {target}
 
-Rules (following the VirtualHome state graph):
+Rules (strictly follow the Edges list; do NOT guess from common sense):
 - If multiple nodes share the same class name, use the one with the smallest id.
+- Only use IN and ON edges to determine container and room. Ignore CLOSE_TO and HOLDS edges.
 - "object": the target object class name (string).
-- "container": the immediate non-room container/support object that the target is IN or ON (e.g. "cabinet", "table", "fridge"), or null if directly in a room or none.
-- "room": the room class name (node with category Rooms) containing the object (following IN chains), or null if unknown.
+- "container": the immediate non-room object that the target is IN or ON (e.g. "cabinet", "table", "fridge"), or null if the target is directly IN a room or has no non-room IN/ON parent.
+- "room": the room class name (node with category=Rooms) reached by following IN edges, or null if unknown.
 
 State graph:
 {graph_text}
@@ -64,10 +65,11 @@ SUMMARY_PROMPT = """Task: Summarize the state and room of each requested salient
 Requested salient object classes:
 {salient_list}
 
-Rules:
+Rules (strictly follow the Nodes and Edges lists; do NOT guess from common sense):
 - For each requested class, use the node with the smallest id.
 - Value format: "<STATES> in <room>" (e.g. "CLOSED in kitchen", "OFF CLOSED in kitchen").
-- If a node has no states listed, use "IDLE" as its state (e.g. "IDLE in livingroom").
+- If a node has empty states (states=[]), ALWAYS use "IDLE" as its state (e.g. "IDLE in livingroom"). Never write "NONE".
+- Find <room> strictly by following IN edges to a node with category=Rooms (do NOT assume an object's typical room).
 - If a requested object class is not present in the graph, use null.
 
 State graph:
@@ -116,7 +118,7 @@ def format_graph(graph: dict[str, Any]) -> str:
         category = node.get("category")
         states = node.get("states") or []
         cat_part = f" category={category}" if category else ""
-        states_part = ",".join(str(s) for s in states) if states else "NONE"
+        states_part = ",".join(str(s) for s in states) if states else ""
         node_lines.append(f"- #{nid} {cname}{cat_part} states=[{states_part}]")
 
     edge_lines: list[str] = []
