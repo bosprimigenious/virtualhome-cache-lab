@@ -49,7 +49,7 @@ Mock 从 gold 读答案，不能作为模型准确率或加速比证据。历史
 
 | 成员 | 主责 | 当前交付 |
 |---|---|---|
-| bosprimigenious | 依赖、缓存、事件日志、集成验收 | 离线实现、聚合验收，以及基于 Mock 回放写成的实验报告 |
+| bosprimigenious | 依赖、缓存、事件日志、集成验收 | 离线实现、聚合验收，以及复算后的实验报告 |
 | e39267d8 | 模型提示、结构化判分、评测分析、报告 | PR #3 已提交客户端和 v3 判分；真实模型结果尚未在本机复跑，未合并 |
 
 - [开发手册](docs/development.md)：实际命令、产物、指标与边界。
@@ -57,7 +57,8 @@ Mock 从 gold 读答案，不能作为模型准确率或加速比证据。历史
 - [阶段计划](docs/plan.md)：状态、前置条件和分工。
 - [协作约定](CONTRIBUTING.md)：独立分支、PR 互审与复跑。
 - [验证记录](docs/verification.md)：实际输出、失败修复与未验证事项。
-- [实验报告](docs/题目3-实验报告-张恒基-2024210926.docx)：Mock 回放的课程报告，并记入尹浩铭已提交的客户端与判分。真实模型数字未复跑，课程完整验收仍是 NOT READY。
-- [队友草稿](docs/teammate-draft/合并说明.md)：尹浩铭的合并说明和完整报告草稿。草稿中的 Qwen 全量结果没有对应的本地事件日志，不作为本仓库的验收数字。
+- [实验报告 PDF](docs/report/题目3-实验报告.pdf)：Mock 对照，加上已离线复算的 Qwen2.5-7B-Instruct 六组 reset。原始事件仍在本机 `results/`，不在本仓库。
+- [报告源文件](docs/report/main.typ)：`typst compile main.typ 题目3-实验报告.pdf`。
+- [队友草稿](docs/teammate-draft/合并说明.md)：合并说明。Word 表里固定 k=5 的两格与日志不符，PDF 以复算为准。
 
 官方环境见 [VirtualHome](https://github.com/xavierpuigf/virtualhome)。当前回放课程风格轨迹，未安装或验证图形模拟器。
