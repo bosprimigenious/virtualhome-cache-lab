@@ -9,4 +9,5 @@ local_data/
 results/
 *.zip
 *.docx
+!docs/题目3-实验报告-张恒基-2024210926.docx
 *.pptx
