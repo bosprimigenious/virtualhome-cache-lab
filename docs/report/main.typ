@@ -412,27 +412,64 @@ $ "cost" = C + lambda S. $
   [依赖粗粒度], [0], [20], [0], [157],
 )
 
-细粒度依赖的整体准确率 42.2% 和位置准确率 75.6% 与无缓存相同，推理耗时从 927.6 秒降到 815.4 秒，少 112.2 秒。它的 20 次错误复用全部是模型原生错复用，状态过期错和漏失效是 0。固定 $k = 5$ 的位置准确率是 44.4%（71/160），摘要是 10.6%（17/160）。桌面 Word 表把这两格写成 48.1% 和 6.9%，与日志不符；图 17 上的位置准确率 44.4% 与复算一致。摘要在无缓存下是 8.8%（14/160）。11 个槽位必须全对，同类物体又有多只，一次选错编号就使整条摘要失败。这是对低准确率的一种解释，不是从日志里逐条读出的原因统计。
+细粒度依赖的整体准确率 42.2% 和位置准确率 75.6% 与无缓存相同，推理耗时从 927.6 秒降到 815.4 秒，少 112.2 秒。它的 20 次错误复用全部是模型原生错复用，状态过期错和漏失效是 0。固定 $k = 5$ 的位置准确率是 44.4%（71/160），摘要是 10.6%（17/160）。无缓存摘要是 8.8%（14/160），答错 146 次。这 146 次按日志逐条归类，一次答案可以同时属于多类：选错同类 id 89 次，空状态没有写成 IDLE 128 次，状态词写错 105 次。其中 105 个槽位只是 `microwave` 的 `OPEN, ON` 和 gold 的 `OPEN ON` 差一个逗号，判分按空白切词，逗号留在词上，所以算错。房间跟错、槽位多了或少了都是 0。只含一类的有 45 次，多于一类的有 101 次。抽查了 `c2c7e29e6d445f7e`（盘子 gold 在卧室、答案在厨房）、`c46556c36ef24be1`（毛巾 gold 为 IDLE、答案为 null）和 `7da78634a56218b9`（微波炉只差逗号），与交付说明一致。
 
-#fig("figs/yhm-qwen-overview.png", [图 16　尹浩铭桌面报告中的六组开销与准确率。左为调用次数和推理耗时，右为整体、位置与摘要准确率。], w: 100%)
+#fig("figs/yhm-qwen-overview.png", [图 16　六组调用次数、推理耗时和整体准确率。数字来自已复算的 summary.json。], w: 100%)
 
-#fig("figs/yhm-qwen-k.png", [图 17　同一报告中固定窗口 $k = 3, 5, 10$ 的调用、错误复用率和准确率。], w: 88%)
+#fig("figs/yhm-qwen-k.png", [图 17　固定窗口 $k = 3, 5, 10$。$k = 5$ 的位置准确率是 44.4%（71/160），摘要是 10.6%（17/160）。], w: 100%)
 
-#fig("figs/yhm-qwen-errors.png", [图 18　同一报告中的复用来源拆分：有效复用、模型原生错复用和状态过期错。], w: 92%)
+#fig("figs/yhm-qwen-errors.png", [图 18　复用拆成有效复用、模型原生错复用和状态过期错。细粒度与粗粒度的状态过期错是 0。], w: 100%)
 
-== 他写出的四个事件
+== 细粒度的 20 次模型原生错复用
 
-下面四条仍按他的桌面报告叙述。复算核对的是全表计数，没有逐条打开这四个 event_id。
+`dependency-fine` 的 `model_error_reuse` 是 20，`state_stale_reuse` 和 `missed_invalidation` 都是 0。下面 20 行都是复用、gold 未变、当前答案错，而且首次答案相对首次 gold 已经错。抽查了开灯 `92624e99139ab937`：复用，容器写成 nightstand，gold 的容器是 null，房间都是卧室。也抽查了 `16db67b4f14c6b6a`：复用，容器是字符串 `"null"`，gold 的容器是 JSON null。
 
-放在 `session_00` 的 `task_0003`、位置查询 plate、动作是走向厨房。细粒度判定依赖未变并复用；粗粒度因整图变化重算，答案相同。报告给出的 event_id 前缀是 `3a7b4430bf33` 和 `f95a889bcbf0`。
+#text(size: 8pt)[
+#set par(first-line-indent: 0em, leading: 0.55em)
+session_00 task_0005 step 2 summary，`292f1c9663353ab640664bde1119b7b27fc8c5cbd39531a5713c39a9ad7ebe56`，Open fridge。毛巾首次为 null，gold 为 IDLE。
 
-`session_00` 的 `task_0000`、会话里放回盘子。基准答案从空容器、卧室变为柜子、厨房。细粒度重算并答对，event_id 前缀 `5b6f69276470`。固定 $k = 5$ 仍在窗口内，复用的答案在报告中写成柜子为 countertop、房间为厨房，event_id 前缀 `fea2de323fcb`。这和 Mock 在同一步复用的「空容器、卧室」不同，因为真实模型第一次写下的答案已经不是基准答案。
+session_01 task_0014 step 1 summary，`6e91cfe55e325a0c6be119e679c8ff45ca39245f8980df226ba39afa9f7a0b97`，Walk kitchen。同样只有毛巾。
 
-同一次抓取新增 `HOLDS_RH`。细粒度因指纹变化重算，固定 $k = 5$ 继续复用。报告写明课程基准答案忽略抓取边，这一步相对基准答案仍算保守失效。
+session_01 task_0015 step 1 summary，`b7911c7825c5c695d4da600f177e82c70c21232afb4e5f591d26ab1942e99637`，Walk kitchen。微波炉只差逗号。
 
-`session_02` 的 `task_0022`、开灯。位置基准答案仍是卧室、无容器。细粒度复用了上一条，但首次生成时模型把容器写成 nightstand，所以复用仍然判错。这是他用来说明模型原生错复用的例子。
+session_02 task_0017 step 2 summary，`6aad5fce9024514e21a3899d1036fd6e45a0942ac506048e28393d31d3497cb7`，Open microwave。柜子首次 CLOSED、gold 为 OPEN；微波炉差逗号；毛巾为 null。
 
-调用次数、漏失效和误失效与 Mock 表一致。这次换后端没有改缓存判定的次数。准确率和耗时来自上述日志，原始文件仍只留在本机。
+session_02 task_0021 step 2 summary，`56d331837678901996256be57f49ba73976b2550e0c6d3d110acdf73b2373d1d`，Open fridge。与上一行同类。
+
+session_02 task_0022 step 2 location lamp，`92624e99139ab9374e268cd087eba5f12fb8c4c74c884a0a43151960a35df876`，SwitchOn lamp。首次容器 nightstand，gold 容器 null。
+
+session_02 task_0022 step 2 summary，`c0592029a82ab62202cf8dd97c4099e8e2d6bd3a13c9d3f82d6772ac201f4f39`，SwitchOn lamp。柜子、逗号和毛巾三类都有。
+
+session_03 task_0025 step 2 summary，`48f818fb7b5bead616bc4bcad71629c1cbce50841649777c8526c5a16819efb9`，Open fridge。三类都有。
+
+session_03 task_0026 step 1 summary，`f0db2f50287498487fb2e2450434c06ad0c883dbe99dd016cdbd619522caa67d`，Walk kitchen。三类都有。
+
+session_03 task_0026 step 2 summary，`d04702e49d7c6211635bf90b65fcc94347565de75caa13b56680860c623d93d9`，SwitchOn microwave。三类都有。
+
+session_03 task_0027 step 1 summary，`10ee5307d90a188edbdb37061730fc74d833e4e412e174f3e39938186558a74d`，Walk kitchen。三类都有。
+
+session_03 task_0029 step 2 summary，`b3dbfdbc020c7a515e04493cbf55b3e5b92b40f7eddfccf7818ae0310a0f299a`，Open fridge。三类都有。
+
+session_03 task_0030 step 1 summary，`49893ed4264d82bbd0923482e323bfa3ef31baea6366205aa0aad4ba5ce1c6a2`，Walk kitchen。三类都有。
+
+session_03 task_0030 step 2 summary，`b05cfb71c5b18b935a30f216ff7a108c2921a8d2e637eeac557e6e0e52166aa1`，SwitchOn microwave。三类都有。
+
+session_03 task_0031 step 1 summary，`01ce00772af8f7f6c708df598cf6346a80dc4632b473f8c3f31dfb42bca8fb91`，Walk kitchen。三类都有。
+
+session_04 task_0033 step 2 location cabinet，`16db67b4f14c6b6a0c53efb7b01f09d6c36282427f1b0e0e58fba6319a465e7d`，Open cabinet。容器写成字符串 null。
+
+session_04 task_0033 step 2 summary，`0960a0e897180842ba32bbfff60914e1d3d6ac37bd8cde7c5d43949aca3d355a`，Open cabinet。三类都有。
+
+session_04 task_0034 step 2 summary，`fef5ea90ec83cd620ff672c2a58d66eda61a2c96ca0452ed5142f0ed65c3156a`，SwitchOn tv。三类都有。
+
+session_04 task_0037 step 2 summary，`1422a85fbe1d01e10a5da93b5f87956f935415a9dc1b9e8cf28452ccd6ffc3fe`，Open fridge。逗号和毛巾。
+
+session_04 task_0038 step 2 summary，`7807bb4bf33d5ebf07c2088ba749baeaafee326144c77725e1d0301a52245d03`，SwitchOn tv。逗号和毛巾。
+]
+
+抓取不在这 20 行里。细粒度里动作含 Grab 的请求没有复用，原因都是依赖变化。抽查 `1440ae2e9197b91be8d01294ce3d623b9f51bb8c7c58ada01176258f235baf16`：session_00、task_0000、第 2 步、位置查询 plate、动作 Grab plate。gold 前后都是空容器、卧室，依赖里多了角色对盘子的 HOLDS_RH。这次相对 gold 计入误失效，`missed_invalidation` 仍是 0，不能写成指导书意义上的漏判。
+
+调用次数、漏失效和误失效与 Mock 表一致。这次换后端没有改缓存判定的次数。准确率和耗时来自上述日志。原始事件只在私发的 zip 里，不在公开仓库。
 
 = 讨论与局限性
 
@@ -440,7 +477,7 @@ $ "cost" = C + lambda S. $
 
 第 4 节和第 5 节仍是基准答案重放，那些事件没有真实推理耗时。第 6 节的 815.4 秒和 42.2% 来自已经复算的在线日志，只代表这一次 Qwen2.5-7B-Instruct、这一套提示和 reset 边界。模型答错会被缓存原样留下：细粒度的 20 次错误复用全部属于这一类，状态过期错是 0。
 
-评测覆盖的是清单引用的 40 个任务，不是包内全部 60 个任务文件。任务长度只有 2、4、8 步三种，相位效应是否在更长的任务上仍以 $k = 3$、$7$ 为局部优点，本文没有证据。判分是结构化等价，摘要只忽略状态词顺序，不衡量短句在语义上是否仍然可用。一条 gold 微调但决策仍然正确的摘要，在本文中会计入错误复用。
+评测覆盖的是清单引用的 40 个任务，不是包内全部 60 个任务文件。任务长度只有 2、4、8 步三种，相位效应是否在更长的任务上仍以 $k = 3$、$7$ 为局部优点，本文没有证据。判分是结构化等价，摘要只忽略状态词顺序，不衡量短句在语义上是否仍然可用。一条 gold 微调但决策仍然正确的摘要，在本文中会计入错误复用。第 6 节仍然只覆盖这 40 个被引用任务。`dependency-coarse` 的指纹仍是整图，不能叫房间级。原始日志只在私发 zip 里。
 
 = 结论
 
