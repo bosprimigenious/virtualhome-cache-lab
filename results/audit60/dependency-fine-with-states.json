@@ -1,0 +1,92 @@
+{
+  "config": "dependency_fine_with-states",
+  "data_dir": "data60",
+  "llm_calls": 232,
+  "counts": {
+    "correct_retention": {
+      "location": 62,
+      "summary": 186,
+      "total": 248
+    },
+    "missed_invalidation": {
+      "location": 0,
+      "summary": 0,
+      "total": 0
+    },
+    "correct_invalidation": {
+      "location": 80,
+      "summary": 49,
+      "total": 129
+    },
+    "false_invalidation": {
+      "location": 62,
+      "summary": 0,
+      "total": 62
+    }
+  },
+  "examples": {
+    "missed_invalidation": [],
+    "false_invalidation": [
+      {
+        "step": 2,
+        "task_id": "task_0000",
+        "action": "[Grab] <plate>",
+        "key": [
+          "location",
+          "plate"
+        ],
+        "created_step": 1,
+        "cached": {
+          "object": "plate",
+          "container": null,
+          "room": "bedroom"
+        },
+        "gold_now": {
+          "object": "plate",
+          "container": null,
+          "room": "bedroom"
+        }
+      },
+      {
+        "step": 3,
+        "task_id": "task_0000",
+        "action": "[Walk] <kitchen>",
+        "key": [
+          "location",
+          "plate"
+        ],
+        "created_step": 2,
+        "cached": {
+          "object": "plate",
+          "container": null,
+          "room": "bedroom"
+        },
+        "gold_now": {
+          "object": "plate",
+          "container": null,
+          "room": "bedroom"
+        }
+      },
+      {
+        "step": 6,
+        "task_id": "task_0001",
+        "action": "[Open] <fridge>",
+        "key": [
+          "location",
+          "fridge"
+        ],
+        "created_step": 5,
+        "cached": {
+          "object": "fridge",
+          "container": null,
+          "room": "kitchen"
+        },
+        "gold_now": {
+          "object": "fridge",
+          "container": null,
+          "room": "kitchen"
+        }
+      }
+    ]
+  }
+}

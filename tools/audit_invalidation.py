@@ -50,7 +50,12 @@ def main() -> None:
     p.add_argument("--data-dir", default="data")
     p.add_argument("--examples", type=int, default=5)
     p.add_argument("--out", required=True)
+    p.add_argument("--variant", choices=["final", "with-states"], default="final",
+                   help="with-states: ablation that also puts object state tokens into fine location deps")
     args = p.parse_args()
+    if args.variant == "with-states":
+        import dependency
+        dependency._identity_tokens = dependency._node_tokens
 
     kwargs = {"k": args.k} if args.strategy == "fixed" else (
         {"granularity": args.granularity} if args.strategy == "dependency" else {})
@@ -122,6 +127,7 @@ def main() -> None:
     table = {kind: {"location": counts[(kind, "location")], "summary": counts[(kind, "summary")],
                     "total": counts[(kind, "location")] + counts[(kind, "summary")]} for kind in kinds}
     label = args.strategy + (f"_k{args.k}" if args.strategy == "fixed" else "") + f"_{args.granularity}"
+    label += "" if args.variant == "final" else "_" + args.variant
     report = {"config": label, "data_dir": str(args.data_dir), "llm_calls": llm.call_count,
               "counts": table, "examples": examples}
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)

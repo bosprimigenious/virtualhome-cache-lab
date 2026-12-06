@@ -72,9 +72,11 @@ def main():
     ax.set_ylim(0, max(calls) * 1.15)
     style(ax)
     ax2 = ax.twinx()
-    rates = [S[k]["stale_reuse_rate"] * 100 for k in keys]
-    ax2.plot(xl, rates, "D", color=C_STALE, ms=8, linestyle="none")
-    for i, r in enumerate(rates):
+    # no reuse -> no stale reuse rate (the package reports 0.0 for an empty denominator)
+    rate_idx = [i for i, k in enumerate(keys) if S[k]["reuse_events"] > 0]
+    rates = [S[keys[i]]["stale_reuse_rate"] * 100 for i in rate_idx]
+    ax2.plot([xl[i] for i in rate_idx], rates, "D", color=C_STALE, ms=8, linestyle="none")
+    for i, r in zip(rate_idx, rates):
         ax2.annotate(f"{r:.1f}%", (i, r), ha="center", va="bottom",
                      xytext=(0, 7), textcoords="offset points", fontsize=9, color=C_STALE,
                      bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.85))
