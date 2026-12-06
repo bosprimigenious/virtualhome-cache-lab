@@ -1,0 +1,25 @@
+[run] session 0
+[run] session 1
+[run] session 2
+[run] session 3
+[run] session 4
+{
+  "total_events": 634,
+  "reuse_events": 284,
+  "compute_events": 196,
+  "eval_events": 0,
+  "invalidate_events": 154,
+  "valid_reuse": 279,
+  "stale_reuse": 5,
+  "valid_reuse_rate": 0.9823943661971831,
+  "stale_reuse_rate": 0.017605633802816902,
+  "llm_calls": 196,
+  "llm_latency_total": 152.40106889995513,
+  "llm_latency_avg": 0.7775564739793629,
+  "strategy": "dependency",
+  "granularity": "fine",
+  "backend": "openai",
+  "oracle": "gold",
+  "k": null
+}
+Wrote D:\Big_3_Term\CS\final\lab-run\work\results\qwen36-35b-a3b-60\dependency_fine\trace_dependency_fine_openai.jsonl and D:\Big_3_Term\CS\final\lab-run\work\results\qwen36-35b-a3b-60\dependency_fine\summary_dependency_fine_openai.json

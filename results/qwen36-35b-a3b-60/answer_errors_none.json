@@ -1,0 +1,56 @@
+{
+  "run_dir": "results/qwen36-35b-a3b-60/none_fine",
+  "accuracy": {
+    "location": {
+      "correct": 224,
+      "total": 240,
+      "rate": 0.9333
+    },
+    "summary": {
+      "correct": 239,
+      "total": 240,
+      "rate": 0.9958
+    }
+  },
+  "overall": {
+    "correct": 463,
+    "total": 480
+  },
+  "wrong_fields": {
+    "location.room": 15,
+    "summary.sink": 1,
+    "location.container": 1
+  },
+  "examples": {
+    "location.room": [
+      {
+        "model": "kitchen",
+        "gold": "bedroom"
+      },
+      {
+        "model": "kitchen",
+        "gold": "bathroom"
+      },
+      {
+        "model": "bedroom",
+        "gold": "livingroom"
+      },
+      {
+        "model": "kitchen",
+        "gold": "bathroom"
+      }
+    ],
+    "summary.sink": [
+      {
+        "model": "OFF in bathroom",
+        "gold": "OFF in kitchen"
+      }
+    ],
+    "location.container": [
+      {
+        "model": "character",
+        "gold": null
+      }
+    ]
+  }
+}

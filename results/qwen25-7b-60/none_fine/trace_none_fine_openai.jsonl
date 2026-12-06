@@ -1,0 +1,480 @@
+{"step": 1, "task_id": "task_0000", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 122.27832159999525, "eval_call": false}
+{"step": 1, "task_id": "task_0000", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.231827900002827, "eval_call": false}
+{"step": 2, "task_id": "task_0000", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.4477303000021493, "eval_call": false}
+{"step": 2, "task_id": "task_0000", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.5342855000053532, "eval_call": false}
+{"step": 3, "task_id": "task_0000", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.5277990999893518, "eval_call": false}
+{"step": 3, "task_id": "task_0000", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.7148398000135785, "eval_call": false}
+{"step": 4, "task_id": "task_0000", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6107232999929693, "eval_call": false}
+{"step": 4, "task_id": "task_0000", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.805384799998137, "eval_call": false}
+{"step": 5, "task_id": "task_0001", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.5107782000122825, "eval_call": false}
+{"step": 5, "task_id": "task_0001", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.4801985999947647, "eval_call": false}
+{"step": 6, "task_id": "task_0001", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 1.6621261999971466, "eval_call": false}
+{"step": 6, "task_id": "task_0001", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.08578920000582, "eval_call": false}
+{"step": 7, "task_id": "task_0002", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.5383263999974588, "eval_call": false}
+{"step": 7, "task_id": "task_0002", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.7289868000079878, "eval_call": false}
+{"step": 8, "task_id": "task_0002", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 1.407216799998423, "eval_call": false}
+{"step": 8, "task_id": "task_0002", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.361702599999262, "eval_call": false}
+{"step": 9, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6095555999927456, "eval_call": false}
+{"step": 9, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.738146099989535, "eval_call": false}
+{"step": 10, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.5310005999926943, "eval_call": false}
+{"step": 10, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.8283612999948673, "eval_call": false}
+{"step": 11, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6070859000028577, "eval_call": false}
+{"step": 11, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.8995262999960687, "eval_call": false}
+{"step": 12, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.602917999989586, "eval_call": false}
+{"step": 12, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.156497700008913, "eval_call": false}
+{"step": 13, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6419009999954142, "eval_call": false}
+{"step": 13, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.9714715000009164, "eval_call": false}
+{"step": 14, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7335631000023568, "eval_call": false}
+{"step": 14, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.391462599989609, "eval_call": false}
+{"step": 15, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7772255000018049, "eval_call": false}
+{"step": 15, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.3492647999955807, "eval_call": false}
+{"step": 16, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 1.196132500001113, "eval_call": false}
+{"step": 16, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.619976600006339, "eval_call": false}
+{"step": 17, "task_id": "task_0004", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7880943999916781, "eval_call": false}
+{"step": 17, "task_id": "task_0004", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.9991584999952465, "eval_call": false}
+{"step": 18, "task_id": "task_0004", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7460617999895476, "eval_call": false}
+{"step": 18, "task_id": "task_0004", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.065916699997615, "eval_call": false}
+{"step": 19, "task_id": "task_0004", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.5462690999993356, "eval_call": false}
+{"step": 19, "task_id": "task_0004", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.036034100005054, "eval_call": false}
+{"step": 20, "task_id": "task_0004", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6201742999983253, "eval_call": false}
+{"step": 20, "task_id": "task_0004", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 1.9585377000039443, "eval_call": false}
+{"step": 21, "task_id": "task_0005", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.5523799000075087, "eval_call": false}
+{"step": 21, "task_id": "task_0005", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 1.7762415000033798, "eval_call": false}
+{"step": 22, "task_id": "task_0005", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.9107805999956327, "eval_call": false}
+{"step": 22, "task_id": "task_0005", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.3447928000096, "eval_call": false}
+{"step": 23, "task_id": "task_0006", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.5353698000108125, "eval_call": false}
+{"step": 23, "task_id": "task_0006", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.912606899990351, "eval_call": false}
+{"step": 24, "task_id": "task_0006", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.608785699994769, "eval_call": false}
+{"step": 24, "task_id": "task_0006", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.667870400007814, "eval_call": false}
+{"step": 25, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7102513999998337, "eval_call": false}
+{"step": 25, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.0764024000091013, "eval_call": false}
+{"step": 26, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6203040999971563, "eval_call": false}
+{"step": 26, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.8487155999901006, "eval_call": false}
+{"step": 27, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6354156999877887, "eval_call": false}
+{"step": 27, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.8176335000025574, "eval_call": false}
+{"step": 28, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.8197550000040792, "eval_call": false}
+{"step": 28, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.4983442000084324, "eval_call": false}
+{"step": 29, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.545206099995994, "eval_call": false}
+{"step": 29, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.413622399995802, "eval_call": false}
+{"step": 30, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.59765020001214, "eval_call": false}
+{"step": 30, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.7385915000049863, "eval_call": false}
+{"step": 31, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.5237643000000389, "eval_call": false}
+{"step": 31, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.501293200009968, "eval_call": false}
+{"step": 32, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.8006213000044227, "eval_call": false}
+{"step": 32, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.0838247000065167, "eval_call": false}
+{"step": 33, "task_id": "task_0008", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 2.242815599995083, "eval_call": false}
+{"step": 33, "task_id": "task_0008", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.595028900002944, "eval_call": false}
+{"step": 34, "task_id": "task_0008", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.9135757999902125, "eval_call": false}
+{"step": 34, "task_id": "task_0008", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 6.190524599995115, "eval_call": false}
+{"step": 35, "task_id": "task_0008", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.7517106000013882, "eval_call": false}
+{"step": 35, "task_id": "task_0008", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.91789019999851, "eval_call": false}
+{"step": 36, "task_id": "task_0008", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 1.0704977999994298, "eval_call": false}
+{"step": 36, "task_id": "task_0008", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.4063133000017842, "eval_call": false}
+{"step": 37, "task_id": "task_0009", "event": "COMPUTE", "key": ["location", "cabinet"], "valid": null, "latency": 0.7807853999984218, "eval_call": false}
+{"step": 37, "task_id": "task_0009", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.8629260000016075, "eval_call": false}
+{"step": 38, "task_id": "task_0009", "event": "COMPUTE", "key": ["location", "cabinet"], "valid": null, "latency": 0.5946146999922348, "eval_call": false}
+{"step": 38, "task_id": "task_0009", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.130668199999491, "eval_call": false}
+{"step": 39, "task_id": "task_0010", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.8276645000005374, "eval_call": false}
+{"step": 39, "task_id": "task_0010", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 125.90725410000596, "eval_call": false}
+{"step": 40, "task_id": "task_0010", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.7942119000072125, "eval_call": false}
+{"step": 40, "task_id": "task_0010", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 127.69190049999452, "eval_call": false}
+{"step": 41, "task_id": "task_0011", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.6789520000020275, "eval_call": false}
+{"step": 41, "task_id": "task_0011", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.8205214999907184, "eval_call": false}
+{"step": 42, "task_id": "task_0011", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.6242759000015212, "eval_call": false}
+{"step": 42, "task_id": "task_0011", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.5927973999932874, "eval_call": false}
+{"step": 43, "task_id": "task_0011", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.6788498999958392, "eval_call": false}
+{"step": 43, "task_id": "task_0011", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.3911736000009114, "eval_call": false}
+{"step": 44, "task_id": "task_0011", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.81231839999964, "eval_call": false}
+{"step": 44, "task_id": "task_0011", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.11423229999491, "eval_call": false}
+{"step": 45, "task_id": "task_0011", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.8765915999974823, "eval_call": false}
+{"step": 45, "task_id": "task_0011", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.71348739998939, "eval_call": false}
+{"step": 46, "task_id": "task_0011", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.7975677999929758, "eval_call": false}
+{"step": 46, "task_id": "task_0011", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.1110444999940228, "eval_call": false}
+{"step": 47, "task_id": "task_0011", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.7272680000023684, "eval_call": false}
+{"step": 47, "task_id": "task_0011", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 6.077774399993359, "eval_call": false}
+{"step": 48, "task_id": "task_0011", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 1.3372426999994786, "eval_call": false}
+{"step": 48, "task_id": "task_0011", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.558959500005585, "eval_call": false}
+{"step": 49, "task_id": "task_0012", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 1.2812765999988187, "eval_call": false}
+{"step": 49, "task_id": "task_0012", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 12.211058900007629, "eval_call": false}
+{"step": 50, "task_id": "task_0012", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 1.0913544000068214, "eval_call": false}
+{"step": 50, "task_id": "task_0012", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.203785400008201, "eval_call": false}
+{"step": 51, "task_id": "task_0012", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.7828790999919875, "eval_call": false}
+{"step": 51, "task_id": "task_0012", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.5413224999938393, "eval_call": false}
+{"step": 52, "task_id": "task_0012", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.6554975999897579, "eval_call": false}
+{"step": 52, "task_id": "task_0012", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.56150080000225, "eval_call": false}
+{"step": 53, "task_id": "task_0013", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.5359163999964949, "eval_call": false}
+{"step": 53, "task_id": "task_0013", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.5050125000125263, "eval_call": false}
+{"step": 54, "task_id": "task_0013", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.9606162999989465, "eval_call": false}
+{"step": 54, "task_id": "task_0013", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.6100987999961944, "eval_call": false}
+{"step": 55, "task_id": "task_0014", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.7108514999999898, "eval_call": false}
+{"step": 55, "task_id": "task_0014", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.2105000999872573, "eval_call": false}
+{"step": 56, "task_id": "task_0014", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 1.0936249999940628, "eval_call": false}
+{"step": 56, "task_id": "task_0014", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.759904199992889, "eval_call": false}
+{"step": 57, "task_id": "task_0015", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.8143101000023307, "eval_call": false}
+{"step": 57, "task_id": "task_0015", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.310367900005076, "eval_call": false}
+{"step": 58, "task_id": "task_0015", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.8123682000004919, "eval_call": false}
+{"step": 58, "task_id": "task_0015", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.527184999999008, "eval_call": false}
+{"step": 59, "task_id": "task_0015", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.582230999993044, "eval_call": false}
+{"step": 59, "task_id": "task_0015", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.897301900011371, "eval_call": false}
+{"step": 60, "task_id": "task_0015", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 3.1911347999994177, "eval_call": false}
+{"step": 60, "task_id": "task_0015", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.9622899999958463, "eval_call": false}
+{"step": 61, "task_id": "task_0015", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6998896000004606, "eval_call": false}
+{"step": 61, "task_id": "task_0015", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.5948742000036873, "eval_call": false}
+{"step": 62, "task_id": "task_0015", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.5563665000081528, "eval_call": false}
+{"step": 62, "task_id": "task_0015", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.1322740000032354, "eval_call": false}
+{"step": 63, "task_id": "task_0015", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 1.5167383000080008, "eval_call": false}
+{"step": 63, "task_id": "task_0015", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 6.166597700008424, "eval_call": false}
+{"step": 64, "task_id": "task_0015", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.8996629000030225, "eval_call": false}
+{"step": 64, "task_id": "task_0015", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 6.898762700002408, "eval_call": false}
+{"step": 65, "task_id": "task_0016", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6127083000028506, "eval_call": false}
+{"step": 65, "task_id": "task_0016", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.3340185999986716, "eval_call": false}
+{"step": 66, "task_id": "task_0016", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 1.5639344000082929, "eval_call": false}
+{"step": 66, "task_id": "task_0016", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.601836400004686, "eval_call": false}
+{"step": 67, "task_id": "task_0016", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.8163704000035068, "eval_call": false}
+{"step": 67, "task_id": "task_0016", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.988603100006003, "eval_call": false}
+{"step": 68, "task_id": "task_0016", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 1.287450700008776, "eval_call": false}
+{"step": 68, "task_id": "task_0016", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.622016799999983, "eval_call": false}
+{"step": 69, "task_id": "task_0017", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 1.6029722999955993, "eval_call": false}
+{"step": 69, "task_id": "task_0017", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.5012366000009933, "eval_call": false}
+{"step": 70, "task_id": "task_0017", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 1.0643979000014951, "eval_call": false}
+{"step": 70, "task_id": "task_0017", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.902254800006631, "eval_call": false}
+{"step": 71, "task_id": "task_0018", "event": "COMPUTE", "key": ["location", "lamp"], "valid": null, "latency": 0.830631099990569, "eval_call": false}
+{"step": 71, "task_id": "task_0018", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.793039799988037, "eval_call": false}
+{"step": 72, "task_id": "task_0018", "event": "COMPUTE", "key": ["location", "lamp"], "valid": null, "latency": 1.2385941999964416, "eval_call": false}
+{"step": 72, "task_id": "task_0018", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.789572899986524, "eval_call": false}
+{"step": 73, "task_id": "task_0019", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.5817762000078801, "eval_call": false}
+{"step": 73, "task_id": "task_0019", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.825408699995023, "eval_call": false}
+{"step": 74, "task_id": "task_0019", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6644517999957316, "eval_call": false}
+{"step": 74, "task_id": "task_0019", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.167488000006415, "eval_call": false}
+{"step": 75, "task_id": "task_0019", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.8137283999967622, "eval_call": false}
+{"step": 75, "task_id": "task_0019", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.4638789000018733, "eval_call": false}
+{"step": 76, "task_id": "task_0019", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.8384675000124844, "eval_call": false}
+{"step": 76, "task_id": "task_0019", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.6864472000015667, "eval_call": false}
+{"step": 77, "task_id": "task_0019", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.8485241000016686, "eval_call": false}
+{"step": 77, "task_id": "task_0019", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.8897613000008278, "eval_call": false}
+{"step": 78, "task_id": "task_0019", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.816296400007559, "eval_call": false}
+{"step": 78, "task_id": "task_0019", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.0302066000003833, "eval_call": false}
+{"step": 79, "task_id": "task_0019", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.8678287999937311, "eval_call": false}
+{"step": 79, "task_id": "task_0019", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.1191811000026064, "eval_call": false}
+{"step": 80, "task_id": "task_0019", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.8074192999920342, "eval_call": false}
+{"step": 80, "task_id": "task_0019", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 6.016617300003418, "eval_call": false}
+{"step": 81, "task_id": "task_0020", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 6.47239389999595, "eval_call": false}
+{"step": 81, "task_id": "task_0020", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 6.724154900002759, "eval_call": false}
+{"step": 82, "task_id": "task_0020", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 1.4280135999870254, "eval_call": false}
+{"step": 82, "task_id": "task_0020", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 6.314801899992744, "eval_call": false}
+{"step": 83, "task_id": "task_0020", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6201183999946807, "eval_call": false}
+{"step": 83, "task_id": "task_0020", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.6860381000005873, "eval_call": false}
+{"step": 84, "task_id": "task_0020", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 2.9544967000110773, "eval_call": false}
+{"step": 84, "task_id": "task_0020", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.992102899996098, "eval_call": false}
+{"step": 85, "task_id": "task_0021", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.586126800000784, "eval_call": false}
+{"step": 85, "task_id": "task_0021", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 6.694289600010961, "eval_call": false}
+{"step": 86, "task_id": "task_0021", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 1.8252637999976287, "eval_call": false}
+{"step": 86, "task_id": "task_0021", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.9178157999995165, "eval_call": false}
+{"step": 87, "task_id": "task_0022", "event": "COMPUTE", "key": ["location", "lamp"], "valid": null, "latency": 1.1265941000019666, "eval_call": false}
+{"step": 87, "task_id": "task_0022", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 6.892418699993868, "eval_call": false}
+{"step": 88, "task_id": "task_0022", "event": "COMPUTE", "key": ["location", "lamp"], "valid": null, "latency": 1.2102479000022868, "eval_call": false}
+{"step": 88, "task_id": "task_0022", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.893935500003863, "eval_call": false}
+{"step": 89, "task_id": "task_0023", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.9678993999987142, "eval_call": false}
+{"step": 89, "task_id": "task_0023", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.2100346999941394, "eval_call": false}
+{"step": 90, "task_id": "task_0023", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7152983999985736, "eval_call": false}
+{"step": 90, "task_id": "task_0023", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.763742600000114, "eval_call": false}
+{"step": 91, "task_id": "task_0023", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 1.2284522000118159, "eval_call": false}
+{"step": 91, "task_id": "task_0023", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.8152382999978727, "eval_call": false}
+{"step": 92, "task_id": "task_0023", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.8830644999979995, "eval_call": false}
+{"step": 92, "task_id": "task_0023", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.878281800003606, "eval_call": false}
+{"step": 93, "task_id": "task_0023", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.8962606999994023, "eval_call": false}
+{"step": 93, "task_id": "task_0023", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.7658142000000225, "eval_call": false}
+{"step": 94, "task_id": "task_0023", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6242430999991484, "eval_call": false}
+{"step": 94, "task_id": "task_0023", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.3034187000012025, "eval_call": false}
+{"step": 95, "task_id": "task_0023", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.5549213000049349, "eval_call": false}
+{"step": 95, "task_id": "task_0023", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.705304499992053, "eval_call": false}
+{"step": 96, "task_id": "task_0023", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6519701000070199, "eval_call": false}
+{"step": 96, "task_id": "task_0023", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.4714257000014186, "eval_call": false}
+{"step": 97, "task_id": "task_0024", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.7415638999955263, "eval_call": false}
+{"step": 97, "task_id": "task_0024", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.79596400000446, "eval_call": false}
+{"step": 98, "task_id": "task_0024", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.8002501000009943, "eval_call": false}
+{"step": 98, "task_id": "task_0024", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.8222456999938004, "eval_call": false}
+{"step": 99, "task_id": "task_0024", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.9083983000018634, "eval_call": false}
+{"step": 99, "task_id": "task_0024", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.036234899991541, "eval_call": false}
+{"step": 100, "task_id": "task_0024", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.8981114000052912, "eval_call": false}
+{"step": 100, "task_id": "task_0024", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.008764499987592, "eval_call": false}
+{"step": 101, "task_id": "task_0025", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.5371980000054464, "eval_call": false}
+{"step": 101, "task_id": "task_0025", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.9945261999964714, "eval_call": false}
+{"step": 102, "task_id": "task_0025", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.7912781000050018, "eval_call": false}
+{"step": 102, "task_id": "task_0025", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.584868500009179, "eval_call": false}
+{"step": 103, "task_id": "task_0026", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.585990599996876, "eval_call": false}
+{"step": 103, "task_id": "task_0026", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.2329606999992393, "eval_call": false}
+{"step": 104, "task_id": "task_0026", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 2.5785765999899013, "eval_call": false}
+{"step": 104, "task_id": "task_0026", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.622293400010676, "eval_call": false}
+{"step": 105, "task_id": "task_0027", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 1.0630677999870386, "eval_call": false}
+{"step": 105, "task_id": "task_0027", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.588168799993582, "eval_call": false}
+{"step": 106, "task_id": "task_0027", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.9971049000014318, "eval_call": false}
+{"step": 106, "task_id": "task_0027", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.389082599998801, "eval_call": false}
+{"step": 107, "task_id": "task_0027", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 1.0210184000025038, "eval_call": false}
+{"step": 107, "task_id": "task_0027", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.461876899993513, "eval_call": false}
+{"step": 108, "task_id": "task_0027", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 3.380124799994519, "eval_call": false}
+{"step": 108, "task_id": "task_0027", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.490909799991641, "eval_call": false}
+{"step": 109, "task_id": "task_0027", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 1.5887679000006756, "eval_call": false}
+{"step": 109, "task_id": "task_0027", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.9135626000061166, "eval_call": false}
+{"step": 110, "task_id": "task_0027", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.5973967000027187, "eval_call": false}
+{"step": 110, "task_id": "task_0027", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.167109999994864, "eval_call": false}
+{"step": 111, "task_id": "task_0027", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6361295999959111, "eval_call": false}
+{"step": 111, "task_id": "task_0027", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.6483076000004075, "eval_call": false}
+{"step": 112, "task_id": "task_0027", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 1.1953743000049144, "eval_call": false}
+{"step": 112, "task_id": "task_0027", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 1.9901868000015384, "eval_call": false}
+{"step": 113, "task_id": "task_0028", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.5103010000020731, "eval_call": false}
+{"step": 113, "task_id": "task_0028", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.4510455999989063, "eval_call": false}
+{"step": 114, "task_id": "task_0028", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 1.8739090000017313, "eval_call": false}
+{"step": 114, "task_id": "task_0028", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 6.846473300000071, "eval_call": false}
+{"step": 115, "task_id": "task_0028", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 1.7469081000017468, "eval_call": false}
+{"step": 115, "task_id": "task_0028", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.261285200002021, "eval_call": false}
+{"step": 116, "task_id": "task_0028", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.8892084999970393, "eval_call": false}
+{"step": 116, "task_id": "task_0028", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.915325000009034, "eval_call": false}
+{"step": 117, "task_id": "task_0029", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.7264712000032887, "eval_call": false}
+{"step": 117, "task_id": "task_0029", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.387443200001144, "eval_call": false}
+{"step": 118, "task_id": "task_0029", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.5654225000034785, "eval_call": false}
+{"step": 118, "task_id": "task_0029", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.6665824000083376, "eval_call": false}
+{"step": 119, "task_id": "task_0030", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.5332499999931315, "eval_call": false}
+{"step": 119, "task_id": "task_0030", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.3254495000001043, "eval_call": false}
+{"step": 120, "task_id": "task_0030", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.5872037999943132, "eval_call": false}
+{"step": 120, "task_id": "task_0030", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.35011110000778, "eval_call": false}
+{"step": 121, "task_id": "task_0031", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6338171999959741, "eval_call": false}
+{"step": 121, "task_id": "task_0031", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.558287100007874, "eval_call": false}
+{"step": 122, "task_id": "task_0031", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.8340997000050265, "eval_call": false}
+{"step": 122, "task_id": "task_0031", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.466084100000444, "eval_call": false}
+{"step": 123, "task_id": "task_0031", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.7790363999956753, "eval_call": false}
+{"step": 123, "task_id": "task_0031", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 17.953772300010314, "eval_call": false}
+{"step": 124, "task_id": "task_0031", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.7152918999927351, "eval_call": false}
+{"step": 124, "task_id": "task_0031", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.39451050000207, "eval_call": false}
+{"step": 125, "task_id": "task_0031", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 1.1685780999978306, "eval_call": false}
+{"step": 125, "task_id": "task_0031", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.837246299997787, "eval_call": false}
+{"step": 126, "task_id": "task_0031", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.7401555999967968, "eval_call": false}
+{"step": 126, "task_id": "task_0031", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.38035160000436, "eval_call": false}
+{"step": 127, "task_id": "task_0031", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.8393271999957506, "eval_call": false}
+{"step": 127, "task_id": "task_0031", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.571554499998456, "eval_call": false}
+{"step": 128, "task_id": "task_0031", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.5256441000092309, "eval_call": false}
+{"step": 128, "task_id": "task_0031", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.67147329999716, "eval_call": false}
+{"step": 129, "task_id": "task_0032", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.6894545999966795, "eval_call": false}
+{"step": 129, "task_id": "task_0032", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.7314442999922903, "eval_call": false}
+{"step": 130, "task_id": "task_0032", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 2.1037918999936664, "eval_call": false}
+{"step": 130, "task_id": "task_0032", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.3585776000109036, "eval_call": false}
+{"step": 131, "task_id": "task_0032", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.709458800003631, "eval_call": false}
+{"step": 131, "task_id": "task_0032", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.586793900001794, "eval_call": false}
+{"step": 132, "task_id": "task_0032", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 1.1429004999954486, "eval_call": false}
+{"step": 132, "task_id": "task_0032", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.003388700002688, "eval_call": false}
+{"step": 133, "task_id": "task_0033", "event": "COMPUTE", "key": ["location", "cabinet"], "valid": null, "latency": 1.1926068000029773, "eval_call": false}
+{"step": 133, "task_id": "task_0033", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.0966760000010254, "eval_call": false}
+{"step": 134, "task_id": "task_0033", "event": "COMPUTE", "key": ["location", "cabinet"], "valid": null, "latency": 0.7534202999959234, "eval_call": false}
+{"step": 134, "task_id": "task_0033", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.247519900003681, "eval_call": false}
+{"step": 135, "task_id": "task_0034", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.6557315000100061, "eval_call": false}
+{"step": 135, "task_id": "task_0034", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.659877800004324, "eval_call": false}
+{"step": 136, "task_id": "task_0034", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.6575608999992255, "eval_call": false}
+{"step": 136, "task_id": "task_0034", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.025700300000608, "eval_call": false}
+{"step": 137, "task_id": "task_0035", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 1.726746699991054, "eval_call": false}
+{"step": 137, "task_id": "task_0035", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.6456755000108387, "eval_call": false}
+{"step": 138, "task_id": "task_0035", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7349897999956738, "eval_call": false}
+{"step": 138, "task_id": "task_0035", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.2006251999991946, "eval_call": false}
+{"step": 139, "task_id": "task_0035", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6362934000062523, "eval_call": false}
+{"step": 139, "task_id": "task_0035", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.4041496999998344, "eval_call": false}
+{"step": 140, "task_id": "task_0035", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6795224000088638, "eval_call": false}
+{"step": 140, "task_id": "task_0035", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.0801657999982126, "eval_call": false}
+{"step": 141, "task_id": "task_0035", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.5271295999991708, "eval_call": false}
+{"step": 141, "task_id": "task_0035", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.849820300005376, "eval_call": false}
+{"step": 142, "task_id": "task_0035", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6142106000042986, "eval_call": false}
+{"step": 142, "task_id": "task_0035", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.0227911999973, "eval_call": false}
+{"step": 143, "task_id": "task_0035", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6244717999943532, "eval_call": false}
+{"step": 143, "task_id": "task_0035", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.1063973999989685, "eval_call": false}
+{"step": 144, "task_id": "task_0035", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.5039219000027515, "eval_call": false}
+{"step": 144, "task_id": "task_0035", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.6791858000069624, "eval_call": false}
+{"step": 145, "task_id": "task_0036", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 3.464446999991196, "eval_call": false}
+{"step": 145, "task_id": "task_0036", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 9.049289799993858, "eval_call": false}
+{"step": 146, "task_id": "task_0036", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.5610664999985602, "eval_call": false}
+{"step": 146, "task_id": "task_0036", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.2373204000032274, "eval_call": false}
+{"step": 147, "task_id": "task_0036", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.559438099997351, "eval_call": false}
+{"step": 147, "task_id": "task_0036", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.3644229999918025, "eval_call": false}
+{"step": 148, "task_id": "task_0036", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.8742595000076108, "eval_call": false}
+{"step": 148, "task_id": "task_0036", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.641730899995309, "eval_call": false}
+{"step": 149, "task_id": "task_0037", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.49872030000551604, "eval_call": false}
+{"step": 149, "task_id": "task_0037", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.3736836000025505, "eval_call": false}
+{"step": 150, "task_id": "task_0037", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.7388057999924058, "eval_call": false}
+{"step": 150, "task_id": "task_0037", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 8.966986399987945, "eval_call": false}
+{"step": 151, "task_id": "task_0038", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.6056690000114031, "eval_call": false}
+{"step": 151, "task_id": "task_0038", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.2070033000054536, "eval_call": false}
+{"step": 152, "task_id": "task_0038", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.8895863999932772, "eval_call": false}
+{"step": 152, "task_id": "task_0038", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.037802799997735, "eval_call": false}
+{"step": 153, "task_id": "task_0039", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.8422079999872949, "eval_call": false}
+{"step": 153, "task_id": "task_0039", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.034135900001274, "eval_call": false}
+{"step": 154, "task_id": "task_0039", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.7137055000057444, "eval_call": false}
+{"step": 154, "task_id": "task_0039", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.940755200004787, "eval_call": false}
+{"step": 155, "task_id": "task_0039", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.4797044000006281, "eval_call": false}
+{"step": 155, "task_id": "task_0039", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.7624952999904053, "eval_call": false}
+{"step": 156, "task_id": "task_0039", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 2.8290540000016335, "eval_call": false}
+{"step": 156, "task_id": "task_0039", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.349091900003259, "eval_call": false}
+{"step": 157, "task_id": "task_0039", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 1.8365674000087893, "eval_call": false}
+{"step": 157, "task_id": "task_0039", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.3380522999941604, "eval_call": false}
+{"step": 158, "task_id": "task_0039", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 1.772475799996755, "eval_call": false}
+{"step": 158, "task_id": "task_0039", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.8203164000005927, "eval_call": false}
+{"step": 159, "task_id": "task_0039", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6217338999995263, "eval_call": false}
+{"step": 159, "task_id": "task_0039", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.0892882000043755, "eval_call": false}
+{"step": 160, "task_id": "task_0039", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.8327808000030927, "eval_call": false}
+{"step": 160, "task_id": "task_0039", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.01222790000611, "eval_call": false}
+{"step": 161, "task_id": "task_0040", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 1.0781442000006791, "eval_call": false}
+{"step": 161, "task_id": "task_0040", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.1960893999930704, "eval_call": false}
+{"step": 162, "task_id": "task_0040", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 121.13918460000423, "eval_call": false}
+{"step": 162, "task_id": "task_0040", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.9115554000018165, "eval_call": false}
+{"step": 163, "task_id": "task_0040", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.5232849000021815, "eval_call": false}
+{"step": 163, "task_id": "task_0040", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 6.301740499999141, "eval_call": false}
+{"step": 164, "task_id": "task_0040", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.8274788999988232, "eval_call": false}
+{"step": 164, "task_id": "task_0040", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.7667318000021623, "eval_call": false}
+{"step": 165, "task_id": "task_0041", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.6534411999891745, "eval_call": false}
+{"step": 165, "task_id": "task_0041", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 6.815676099999109, "eval_call": false}
+{"step": 166, "task_id": "task_0041", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.5971602000063285, "eval_call": false}
+{"step": 166, "task_id": "task_0041", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.702772799995728, "eval_call": false}
+{"step": 167, "task_id": "task_0042", "event": "COMPUTE", "key": ["location", "lamp"], "valid": null, "latency": 0.7057492000021739, "eval_call": false}
+{"step": 167, "task_id": "task_0042", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.255197999998927, "eval_call": false}
+{"step": 168, "task_id": "task_0042", "event": "COMPUTE", "key": ["location", "lamp"], "valid": null, "latency": 0.49732889998995233, "eval_call": false}
+{"step": 168, "task_id": "task_0042", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.7433083999931114, "eval_call": false}
+{"step": 169, "task_id": "task_0043", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6891560000076424, "eval_call": false}
+{"step": 169, "task_id": "task_0043", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.008067300004768, "eval_call": false}
+{"step": 170, "task_id": "task_0043", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 3.8261788000090746, "eval_call": false}
+{"step": 170, "task_id": "task_0043", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.082253100001253, "eval_call": false}
+{"step": 171, "task_id": "task_0043", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6234114999970188, "eval_call": false}
+{"step": 171, "task_id": "task_0043", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.802357100008521, "eval_call": false}
+{"step": 172, "task_id": "task_0043", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6525448999891523, "eval_call": false}
+{"step": 172, "task_id": "task_0043", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.9298328000004403, "eval_call": false}
+{"step": 173, "task_id": "task_0043", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.754966799999238, "eval_call": false}
+{"step": 173, "task_id": "task_0043", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.161643499988713, "eval_call": false}
+{"step": 174, "task_id": "task_0043", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.5991772999987006, "eval_call": false}
+{"step": 174, "task_id": "task_0043", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.5781334999919636, "eval_call": false}
+{"step": 175, "task_id": "task_0043", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6406684999965364, "eval_call": false}
+{"step": 175, "task_id": "task_0043", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.420107400001143, "eval_call": false}
+{"step": 176, "task_id": "task_0043", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.5768977999978233, "eval_call": false}
+{"step": 176, "task_id": "task_0043", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.888268099995912, "eval_call": false}
+{"step": 177, "task_id": "task_0044", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6807984000042779, "eval_call": false}
+{"step": 177, "task_id": "task_0044", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.4442203999933554, "eval_call": false}
+{"step": 178, "task_id": "task_0044", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.7381472000124631, "eval_call": false}
+{"step": 178, "task_id": "task_0044", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.651126500000828, "eval_call": false}
+{"step": 179, "task_id": "task_0044", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.9024430999998003, "eval_call": false}
+{"step": 179, "task_id": "task_0044", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.7762080999964382, "eval_call": false}
+{"step": 180, "task_id": "task_0044", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.9066554999881191, "eval_call": false}
+{"step": 180, "task_id": "task_0044", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.441131299987319, "eval_call": false}
+{"step": 181, "task_id": "task_0045", "event": "COMPUTE", "key": ["location", "cabinet"], "valid": null, "latency": 0.5633564000017941, "eval_call": false}
+{"step": 181, "task_id": "task_0045", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.989097999990918, "eval_call": false}
+{"step": 182, "task_id": "task_0045", "event": "COMPUTE", "key": ["location", "cabinet"], "valid": null, "latency": 0.4511800000036601, "eval_call": false}
+{"step": 182, "task_id": "task_0045", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 1.833679100003792, "eval_call": false}
+{"step": 183, "task_id": "task_0046", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 2.4770332999905804, "eval_call": false}
+{"step": 183, "task_id": "task_0046", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.1649123999959556, "eval_call": false}
+{"step": 184, "task_id": "task_0046", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.6007864000130212, "eval_call": false}
+{"step": 184, "task_id": "task_0046", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.531962100008968, "eval_call": false}
+{"step": 185, "task_id": "task_0047", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7300258000032045, "eval_call": false}
+{"step": 185, "task_id": "task_0047", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.3852388999948744, "eval_call": false}
+{"step": 186, "task_id": "task_0047", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 2.228084400005173, "eval_call": false}
+{"step": 186, "task_id": "task_0047", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.5166611000022385, "eval_call": false}
+{"step": 187, "task_id": "task_0047", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6725406000041403, "eval_call": false}
+{"step": 187, "task_id": "task_0047", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 123.17931329998828, "eval_call": false}
+{"step": 188, "task_id": "task_0047", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6045631000015419, "eval_call": false}
+{"step": 188, "task_id": "task_0047", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.9248300999897765, "eval_call": false}
+{"step": 189, "task_id": "task_0047", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6531736000033561, "eval_call": false}
+{"step": 189, "task_id": "task_0047", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.150661599996965, "eval_call": false}
+{"step": 190, "task_id": "task_0047", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6398843999922974, "eval_call": false}
+{"step": 190, "task_id": "task_0047", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.027589999997872, "eval_call": false}
+{"step": 191, "task_id": "task_0047", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6264844000106677, "eval_call": false}
+{"step": 191, "task_id": "task_0047", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.5224213000037707, "eval_call": false}
+{"step": 192, "task_id": "task_0047", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.8597565999953076, "eval_call": false}
+{"step": 192, "task_id": "task_0047", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.9844370000064373, "eval_call": false}
+{"step": 193, "task_id": "task_0048", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.6415763999975752, "eval_call": false}
+{"step": 193, "task_id": "task_0048", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.6031650000077207, "eval_call": false}
+{"step": 194, "task_id": "task_0048", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.5311058999941451, "eval_call": false}
+{"step": 194, "task_id": "task_0048", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 6.511961800002609, "eval_call": false}
+{"step": 195, "task_id": "task_0048", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.7008585000003222, "eval_call": false}
+{"step": 195, "task_id": "task_0048", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.2100601000129245, "eval_call": false}
+{"step": 196, "task_id": "task_0048", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.5379218000016408, "eval_call": false}
+{"step": 196, "task_id": "task_0048", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.355243800004246, "eval_call": false}
+{"step": 197, "task_id": "task_0049", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.6250222000089707, "eval_call": false}
+{"step": 197, "task_id": "task_0049", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.3899451999895973, "eval_call": false}
+{"step": 198, "task_id": "task_0049", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.715151500000502, "eval_call": false}
+{"step": 198, "task_id": "task_0049", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 7.12459900000249, "eval_call": false}
+{"step": 199, "task_id": "task_0050", "event": "COMPUTE", "key": ["location", "lamp"], "valid": null, "latency": 0.7982014000008348, "eval_call": false}
+{"step": 199, "task_id": "task_0050", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.1280399999959627, "eval_call": false}
+{"step": 200, "task_id": "task_0050", "event": "COMPUTE", "key": ["location", "lamp"], "valid": null, "latency": 0.8088450999930501, "eval_call": false}
+{"step": 200, "task_id": "task_0050", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.623129700004938, "eval_call": false}
+{"step": 201, "task_id": "task_0051", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.9766949999902863, "eval_call": false}
+{"step": 201, "task_id": "task_0051", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.125265099995886, "eval_call": false}
+{"step": 202, "task_id": "task_0051", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.870994700002484, "eval_call": false}
+{"step": 202, "task_id": "task_0051", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.396719500000472, "eval_call": false}
+{"step": 203, "task_id": "task_0051", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.675288600003114, "eval_call": false}
+{"step": 203, "task_id": "task_0051", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.5801296000136063, "eval_call": false}
+{"step": 204, "task_id": "task_0051", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.7448204999964219, "eval_call": false}
+{"step": 204, "task_id": "task_0051", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 8.147575800001505, "eval_call": false}
+{"step": 205, "task_id": "task_0051", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 2.3691745000105584, "eval_call": false}
+{"step": 205, "task_id": "task_0051", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.808735099999467, "eval_call": false}
+{"step": 206, "task_id": "task_0051", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6259128999954555, "eval_call": false}
+{"step": 206, "task_id": "task_0051", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.188375999990967, "eval_call": false}
+{"step": 207, "task_id": "task_0051", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.7828122999926563, "eval_call": false}
+{"step": 207, "task_id": "task_0051", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.5630374000029406, "eval_call": false}
+{"step": 208, "task_id": "task_0051", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.48429229999601375, "eval_call": false}
+{"step": 208, "task_id": "task_0051", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.3589381000056164, "eval_call": false}
+{"step": 209, "task_id": "task_0052", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.6277466999890748, "eval_call": false}
+{"step": 209, "task_id": "task_0052", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.5437873999908334, "eval_call": false}
+{"step": 210, "task_id": "task_0052", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.6206994999956805, "eval_call": false}
+{"step": 210, "task_id": "task_0052", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.2680873000063, "eval_call": false}
+{"step": 211, "task_id": "task_0052", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.6300388999952702, "eval_call": false}
+{"step": 211, "task_id": "task_0052", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.1695527999982005, "eval_call": false}
+{"step": 212, "task_id": "task_0052", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.6925236999959452, "eval_call": false}
+{"step": 212, "task_id": "task_0052", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.7327943999989657, "eval_call": false}
+{"step": 213, "task_id": "task_0053", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.8264099999942118, "eval_call": false}
+{"step": 213, "task_id": "task_0053", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 1.6454798999911873, "eval_call": false}
+{"step": 214, "task_id": "task_0053", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.5252636000077473, "eval_call": false}
+{"step": 214, "task_id": "task_0053", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 1.9324884000088787, "eval_call": false}
+{"step": 215, "task_id": "task_0054", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 1.0968523000046844, "eval_call": false}
+{"step": 215, "task_id": "task_0054", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.52434849999554, "eval_call": false}
+{"step": 216, "task_id": "task_0054", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 2.5284516000101576, "eval_call": false}
+{"step": 216, "task_id": "task_0054", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.005368099999032, "eval_call": false}
+{"step": 217, "task_id": "task_0055", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6332958999992115, "eval_call": false}
+{"step": 217, "task_id": "task_0055", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 7.326126699990709, "eval_call": false}
+{"step": 218, "task_id": "task_0055", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.4918474000005517, "eval_call": false}
+{"step": 218, "task_id": "task_0055", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.227169600009802, "eval_call": false}
+{"step": 219, "task_id": "task_0055", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 1.108408000000054, "eval_call": false}
+{"step": 219, "task_id": "task_0055", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.329066900012549, "eval_call": false}
+{"step": 220, "task_id": "task_0055", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7316545000066981, "eval_call": false}
+{"step": 220, "task_id": "task_0055", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.7141386000002967, "eval_call": false}
+{"step": 221, "task_id": "task_0055", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.9209422999992967, "eval_call": false}
+{"step": 221, "task_id": "task_0055", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.4045707000041148, "eval_call": false}
+{"step": 222, "task_id": "task_0055", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6825336000038078, "eval_call": false}
+{"step": 222, "task_id": "task_0055", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.3367721999966307, "eval_call": false}
+{"step": 223, "task_id": "task_0055", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7990960000024643, "eval_call": false}
+{"step": 223, "task_id": "task_0055", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.119782399997348, "eval_call": false}
+{"step": 224, "task_id": "task_0055", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6305228999990504, "eval_call": false}
+{"step": 224, "task_id": "task_0055", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.0017708000086714, "eval_call": false}
+{"step": 225, "task_id": "task_0056", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.7447717000031844, "eval_call": false}
+{"step": 225, "task_id": "task_0056", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.4848595000075875, "eval_call": false}
+{"step": 226, "task_id": "task_0056", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.7718234000058146, "eval_call": false}
+{"step": 226, "task_id": "task_0056", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.2387902999907965, "eval_call": false}
+{"step": 227, "task_id": "task_0056", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.6293561000056798, "eval_call": false}
+{"step": 227, "task_id": "task_0056", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.3837788999953773, "eval_call": false}
+{"step": 228, "task_id": "task_0056", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.7638360999990255, "eval_call": false}
+{"step": 228, "task_id": "task_0056", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.250427999999374, "eval_call": false}
+{"step": 229, "task_id": "task_0057", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.49186599999666214, "eval_call": false}
+{"step": 229, "task_id": "task_0057", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.6123267999937525, "eval_call": false}
+{"step": 230, "task_id": "task_0057", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.6254193999920972, "eval_call": false}
+{"step": 230, "task_id": "task_0057", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.712622099992586, "eval_call": false}
+{"step": 231, "task_id": "task_0058", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.9784155000088504, "eval_call": false}
+{"step": 231, "task_id": "task_0058", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 6.087422399999923, "eval_call": false}
+{"step": 232, "task_id": "task_0058", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.6081035000097472, "eval_call": false}
+{"step": 232, "task_id": "task_0058", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.5830291000020225, "eval_call": false}
+{"step": 233, "task_id": "task_0059", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.9837157000001753, "eval_call": false}
+{"step": 233, "task_id": "task_0059", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.800239799995325, "eval_call": false}
+{"step": 234, "task_id": "task_0059", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.8122110999975121, "eval_call": false}
+{"step": 234, "task_id": "task_0059", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.6444090000004508, "eval_call": false}
+{"step": 235, "task_id": "task_0059", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.9507063999917591, "eval_call": false}
+{"step": 235, "task_id": "task_0059", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.592390499994508, "eval_call": false}
+{"step": 236, "task_id": "task_0059", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.957516399997985, "eval_call": false}
+{"step": 236, "task_id": "task_0059", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.96686069999123, "eval_call": false}
+{"step": 237, "task_id": "task_0059", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 1.103012799998396, "eval_call": false}
+{"step": 237, "task_id": "task_0059", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.4250104000093415, "eval_call": false}
+{"step": 238, "task_id": "task_0059", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 3.9808961000089766, "eval_call": false}
+{"step": 238, "task_id": "task_0059", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.133654799996293, "eval_call": false}
+{"step": 239, "task_id": "task_0059", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.7949762000062037, "eval_call": false}
+{"step": 239, "task_id": "task_0059", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 1.9899579999910202, "eval_call": false}
+{"step": 240, "task_id": "task_0059", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.5937514999968698, "eval_call": false}
+{"step": 240, "task_id": "task_0059", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.113684399999329, "eval_call": false}

@@ -1,0 +1,19 @@
+{
+  "total_events": 480,
+  "reuse_events": 397,
+  "compute_events": 83,
+  "eval_events": 0,
+  "invalidate_events": 0,
+  "valid_reuse": 140,
+  "stale_reuse": 257,
+  "valid_reuse_rate": 0.3526448362720403,
+  "stale_reuse_rate": 0.6473551637279596,
+  "llm_calls": 83,
+  "llm_latency_total": 493.4626912001113,
+  "llm_latency_avg": 5.945333628917004,
+  "strategy": "fixed",
+  "granularity": "fine",
+  "backend": "openai",
+  "oracle": "gold",
+  "k": 10
+}

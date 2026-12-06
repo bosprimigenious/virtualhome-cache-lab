@@ -1,0 +1,38 @@
+{
+  "none_fine": {
+    "reuse": 0,
+    "valid": 0,
+    "state_stale": 0,
+    "model_error": 0
+  },
+  "fixed-k3_fine": {
+    "reuse": 297,
+    "valid": 139,
+    "state_stale": 90,
+    "model_error": 68
+  },
+  "fixed-k5_fine": {
+    "reuse": 356,
+    "valid": 129,
+    "state_stale": 155,
+    "model_error": 72
+  },
+  "fixed-k10_fine": {
+    "reuse": 397,
+    "valid": 140,
+    "state_stale": 201,
+    "model_error": 56
+  },
+  "dependency_fine": {
+    "reuse": 284,
+    "valid": 161,
+    "state_stale": 0,
+    "model_error": 123
+  },
+  "dependency_coarse": {
+    "reuse": 332,
+    "valid": 131,
+    "state_stale": 119,
+    "model_error": 82
+  }
+}

@@ -1,0 +1,480 @@
+{"step": 1, "task_id": "task_0000", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 3.065183300001081, "eval_call": false}
+{"step": 1, "task_id": "task_0000", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.5999098000029335, "eval_call": false}
+{"step": 2, "task_id": "task_0000", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 2, "task_id": "task_0000", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 3, "task_id": "task_0000", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 3, "task_id": "task_0000", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 4, "task_id": "task_0000", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 1.0577505999972345, "eval_call": false}
+{"step": 4, "task_id": "task_0000", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.168189899995923, "eval_call": false}
+{"step": 5, "task_id": "task_0001", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.7450384000112535, "eval_call": false}
+{"step": 5, "task_id": "task_0001", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 6, "task_id": "task_0001", "event": "REUSE", "key": ["location", "fridge"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 6, "task_id": "task_0001", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 7, "task_id": "task_0002", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.8287943999894196, "eval_call": false}
+{"step": 7, "task_id": "task_0002", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.5548836999951163, "eval_call": false}
+{"step": 8, "task_id": "task_0002", "event": "REUSE", "key": ["location", "tv"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 8, "task_id": "task_0002", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 9, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 1.0454517000034684, "eval_call": false}
+{"step": 9, "task_id": "task_0003", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 10, "task_id": "task_0003", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 10, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.166669099999126, "eval_call": false}
+{"step": 11, "task_id": "task_0003", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 11, "task_id": "task_0003", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 12, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 121.23123649999616, "eval_call": false}
+{"step": 12, "task_id": "task_0003", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 13, "task_id": "task_0003", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 13, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.6283679000043776, "eval_call": false}
+{"step": 14, "task_id": "task_0003", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 14, "task_id": "task_0003", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 15, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6125510999991093, "eval_call": false}
+{"step": 15, "task_id": "task_0003", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 16, "task_id": "task_0003", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 16, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.461383600006229, "eval_call": false}
+{"step": 17, "task_id": "task_0004", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 17, "task_id": "task_0004", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 18, "task_id": "task_0004", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7641485999920405, "eval_call": false}
+{"step": 18, "task_id": "task_0004", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 19, "task_id": "task_0004", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 19, "task_id": "task_0004", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.814924400008749, "eval_call": false}
+{"step": 20, "task_id": "task_0004", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 20, "task_id": "task_0004", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 21, "task_id": "task_0005", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.7049515999970026, "eval_call": false}
+{"step": 21, "task_id": "task_0005", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 22, "task_id": "task_0005", "event": "REUSE", "key": ["location", "fridge"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 22, "task_id": "task_0005", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.740237200006959, "eval_call": false}
+{"step": 23, "task_id": "task_0006", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.5637270000006538, "eval_call": false}
+{"step": 23, "task_id": "task_0006", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 24, "task_id": "task_0006", "event": "REUSE", "key": ["location", "tv"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 24, "task_id": "task_0006", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 25, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7032983000099193, "eval_call": false}
+{"step": 25, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.262020100009977, "eval_call": false}
+{"step": 26, "task_id": "task_0007", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 26, "task_id": "task_0007", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 27, "task_id": "task_0007", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 27, "task_id": "task_0007", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 28, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7026222999993479, "eval_call": false}
+{"step": 28, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.1135407999972813, "eval_call": false}
+{"step": 29, "task_id": "task_0007", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 29, "task_id": "task_0007", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 30, "task_id": "task_0007", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 30, "task_id": "task_0007", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 31, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 1.1339041000028374, "eval_call": false}
+{"step": 31, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.266267799990601, "eval_call": false}
+{"step": 32, "task_id": "task_0007", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 32, "task_id": "task_0007", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 33, "task_id": "task_0008", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.8912334000051487, "eval_call": false}
+{"step": 33, "task_id": "task_0008", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 34, "task_id": "task_0008", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 34, "task_id": "task_0008", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.512819600000512, "eval_call": false}
+{"step": 35, "task_id": "task_0008", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 35, "task_id": "task_0008", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 36, "task_id": "task_0008", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 2.717220399994403, "eval_call": false}
+{"step": 36, "task_id": "task_0008", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 37, "task_id": "task_0009", "event": "COMPUTE", "key": ["location", "cabinet"], "valid": null, "latency": 6.4095684999920195, "eval_call": false}
+{"step": 37, "task_id": "task_0009", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.183434499995201, "eval_call": false}
+{"step": 38, "task_id": "task_0009", "event": "REUSE", "key": ["location", "cabinet"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 38, "task_id": "task_0009", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 39, "task_id": "task_0010", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 1.5122533999965526, "eval_call": false}
+{"step": 39, "task_id": "task_0010", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 40, "task_id": "task_0010", "event": "REUSE", "key": ["location", "tv"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 40, "task_id": "task_0010", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.488255800009938, "eval_call": false}
+{"step": 41, "task_id": "task_0011", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.7334438000107184, "eval_call": false}
+{"step": 41, "task_id": "task_0011", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 42, "task_id": "task_0011", "event": "REUSE", "key": ["location", "bowl"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 42, "task_id": "task_0011", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 43, "task_id": "task_0011", "event": "REUSE", "key": ["location", "bowl"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 43, "task_id": "task_0011", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.3854314999916824, "eval_call": false}
+{"step": 44, "task_id": "task_0011", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.6857460000028368, "eval_call": false}
+{"step": 44, "task_id": "task_0011", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 45, "task_id": "task_0011", "event": "REUSE", "key": ["location", "bowl"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 45, "task_id": "task_0011", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 46, "task_id": "task_0011", "event": "REUSE", "key": ["location", "bowl"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 46, "task_id": "task_0011", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.387458900004276, "eval_call": false}
+{"step": 47, "task_id": "task_0011", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.7068873000098392, "eval_call": false}
+{"step": 47, "task_id": "task_0011", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 48, "task_id": "task_0011", "event": "REUSE", "key": ["location", "bowl"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 48, "task_id": "task_0011", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 49, "task_id": "task_0012", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.6680368999950588, "eval_call": false}
+{"step": 49, "task_id": "task_0012", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.062535100005334, "eval_call": false}
+{"step": 50, "task_id": "task_0012", "event": "REUSE", "key": ["location", "pillow"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 50, "task_id": "task_0012", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 51, "task_id": "task_0012", "event": "REUSE", "key": ["location", "pillow"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 51, "task_id": "task_0012", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 52, "task_id": "task_0012", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.8225032999907853, "eval_call": false}
+{"step": 52, "task_id": "task_0012", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.0772017999988748, "eval_call": false}
+{"step": 53, "task_id": "task_0013", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.7741188000072725, "eval_call": false}
+{"step": 53, "task_id": "task_0013", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 54, "task_id": "task_0013", "event": "REUSE", "key": ["location", "microwave"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 54, "task_id": "task_0013", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 55, "task_id": "task_0014", "event": "REUSE", "key": ["location", "microwave"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 55, "task_id": "task_0014", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.200438200001372, "eval_call": false}
+{"step": 56, "task_id": "task_0014", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.7893748999922536, "eval_call": false}
+{"step": 56, "task_id": "task_0014", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 57, "task_id": "task_0015", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 2.239928200011491, "eval_call": false}
+{"step": 57, "task_id": "task_0015", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 58, "task_id": "task_0015", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 58, "task_id": "task_0015", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.0403074999921955, "eval_call": false}
+{"step": 59, "task_id": "task_0015", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 59, "task_id": "task_0015", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 60, "task_id": "task_0015", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.9944608000078006, "eval_call": false}
+{"step": 60, "task_id": "task_0015", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 61, "task_id": "task_0015", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 61, "task_id": "task_0015", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.0697934000054374, "eval_call": false}
+{"step": 62, "task_id": "task_0015", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 62, "task_id": "task_0015", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 63, "task_id": "task_0015", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 1.4142280999949435, "eval_call": false}
+{"step": 63, "task_id": "task_0015", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 64, "task_id": "task_0015", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 64, "task_id": "task_0015", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.989466500002891, "eval_call": false}
+{"step": 65, "task_id": "task_0016", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7986774999881163, "eval_call": false}
+{"step": 65, "task_id": "task_0016", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 66, "task_id": "task_0016", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 66, "task_id": "task_0016", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 67, "task_id": "task_0016", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 67, "task_id": "task_0016", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.29772590000357, "eval_call": false}
+{"step": 68, "task_id": "task_0016", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.646775000001071, "eval_call": false}
+{"step": 68, "task_id": "task_0016", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 69, "task_id": "task_0017", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.6207337000087136, "eval_call": false}
+{"step": 69, "task_id": "task_0017", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 70, "task_id": "task_0017", "event": "REUSE", "key": ["location", "microwave"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 70, "task_id": "task_0017", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.5128151000099024, "eval_call": false}
+{"step": 71, "task_id": "task_0018", "event": "COMPUTE", "key": ["location", "lamp"], "valid": null, "latency": 0.5304587999999058, "eval_call": false}
+{"step": 71, "task_id": "task_0018", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 72, "task_id": "task_0018", "event": "REUSE", "key": ["location", "lamp"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 72, "task_id": "task_0018", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 73, "task_id": "task_0019", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.9165984999999637, "eval_call": false}
+{"step": 73, "task_id": "task_0019", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.7191867000074126, "eval_call": false}
+{"step": 74, "task_id": "task_0019", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 74, "task_id": "task_0019", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 75, "task_id": "task_0019", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 75, "task_id": "task_0019", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 76, "task_id": "task_0019", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6907959000091068, "eval_call": false}
+{"step": 76, "task_id": "task_0019", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.9188231000007363, "eval_call": false}
+{"step": 77, "task_id": "task_0019", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 77, "task_id": "task_0019", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 78, "task_id": "task_0019", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 78, "task_id": "task_0019", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 79, "task_id": "task_0019", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.664482100008172, "eval_call": false}
+{"step": 79, "task_id": "task_0019", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.4657279000093695, "eval_call": false}
+{"step": 80, "task_id": "task_0019", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 80, "task_id": "task_0019", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 81, "task_id": "task_0020", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.586515299990424, "eval_call": false}
+{"step": 81, "task_id": "task_0020", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 82, "task_id": "task_0020", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 82, "task_id": "task_0020", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.2095392999908654, "eval_call": false}
+{"step": 83, "task_id": "task_0020", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 83, "task_id": "task_0020", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 84, "task_id": "task_0020", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6490673999942373, "eval_call": false}
+{"step": 84, "task_id": "task_0020", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 85, "task_id": "task_0021", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.8678794000006747, "eval_call": false}
+{"step": 85, "task_id": "task_0021", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.902580499998294, "eval_call": false}
+{"step": 86, "task_id": "task_0021", "event": "REUSE", "key": ["location", "fridge"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 86, "task_id": "task_0021", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 87, "task_id": "task_0022", "event": "COMPUTE", "key": ["location", "lamp"], "valid": null, "latency": 0.9541186999995261, "eval_call": false}
+{"step": 87, "task_id": "task_0022", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 88, "task_id": "task_0022", "event": "REUSE", "key": ["location", "lamp"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 88, "task_id": "task_0022", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.7005468999996083, "eval_call": false}
+{"step": 89, "task_id": "task_0023", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7109372000122676, "eval_call": false}
+{"step": 89, "task_id": "task_0023", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 90, "task_id": "task_0023", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 90, "task_id": "task_0023", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 91, "task_id": "task_0023", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 91, "task_id": "task_0023", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.4666579000040656, "eval_call": false}
+{"step": 92, "task_id": "task_0023", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.5051616999990074, "eval_call": false}
+{"step": 92, "task_id": "task_0023", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 93, "task_id": "task_0023", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 93, "task_id": "task_0023", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 94, "task_id": "task_0023", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 94, "task_id": "task_0023", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.5669210000050953, "eval_call": false}
+{"step": 95, "task_id": "task_0023", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.791578300006222, "eval_call": false}
+{"step": 95, "task_id": "task_0023", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 96, "task_id": "task_0023", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 96, "task_id": "task_0023", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 97, "task_id": "task_0024", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.4662619000009727, "eval_call": false}
+{"step": 97, "task_id": "task_0024", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.055650999987847, "eval_call": false}
+{"step": 98, "task_id": "task_0024", "event": "REUSE", "key": ["location", "book"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 98, "task_id": "task_0024", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 99, "task_id": "task_0024", "event": "REUSE", "key": ["location", "book"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 99, "task_id": "task_0024", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 100, "task_id": "task_0024", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.6382888000080129, "eval_call": false}
+{"step": 100, "task_id": "task_0024", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.9882442000089213, "eval_call": false}
+{"step": 101, "task_id": "task_0025", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.6225074000103632, "eval_call": false}
+{"step": 101, "task_id": "task_0025", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 102, "task_id": "task_0025", "event": "REUSE", "key": ["location", "fridge"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 102, "task_id": "task_0025", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 103, "task_id": "task_0026", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 4.949056700002984, "eval_call": false}
+{"step": 103, "task_id": "task_0026", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.813047599993297, "eval_call": false}
+{"step": 104, "task_id": "task_0026", "event": "REUSE", "key": ["location", "microwave"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 104, "task_id": "task_0026", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 105, "task_id": "task_0027", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.8009233000047971, "eval_call": false}
+{"step": 105, "task_id": "task_0027", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 106, "task_id": "task_0027", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 106, "task_id": "task_0027", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.7014028999983566, "eval_call": false}
+{"step": 107, "task_id": "task_0027", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 107, "task_id": "task_0027", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 108, "task_id": "task_0027", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6362759000039659, "eval_call": false}
+{"step": 108, "task_id": "task_0027", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 109, "task_id": "task_0027", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 109, "task_id": "task_0027", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.632101299997885, "eval_call": false}
+{"step": 110, "task_id": "task_0027", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 110, "task_id": "task_0027", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 111, "task_id": "task_0027", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.962766600001487, "eval_call": false}
+{"step": 111, "task_id": "task_0027", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 112, "task_id": "task_0027", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 112, "task_id": "task_0027", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.682364999986021, "eval_call": false}
+{"step": 113, "task_id": "task_0028", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.5587015000055544, "eval_call": false}
+{"step": 113, "task_id": "task_0028", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 114, "task_id": "task_0028", "event": "REUSE", "key": ["location", "pillow"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 114, "task_id": "task_0028", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 115, "task_id": "task_0028", "event": "REUSE", "key": ["location", "pillow"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 115, "task_id": "task_0028", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.883168600004865, "eval_call": false}
+{"step": 116, "task_id": "task_0028", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.5331623000092804, "eval_call": false}
+{"step": 116, "task_id": "task_0028", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 117, "task_id": "task_0029", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.5748783000017283, "eval_call": false}
+{"step": 117, "task_id": "task_0029", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 118, "task_id": "task_0029", "event": "REUSE", "key": ["location", "fridge"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 118, "task_id": "task_0029", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.305180899988045, "eval_call": false}
+{"step": 119, "task_id": "task_0030", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.9634643999888794, "eval_call": false}
+{"step": 119, "task_id": "task_0030", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 120, "task_id": "task_0030", "event": "REUSE", "key": ["location", "microwave"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 120, "task_id": "task_0030", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 121, "task_id": "task_0031", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6867626000021119, "eval_call": false}
+{"step": 121, "task_id": "task_0031", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.095408499997575, "eval_call": false}
+{"step": 122, "task_id": "task_0031", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 122, "task_id": "task_0031", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 123, "task_id": "task_0031", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 123, "task_id": "task_0031", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 124, "task_id": "task_0031", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.9070322999905329, "eval_call": false}
+{"step": 124, "task_id": "task_0031", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.4613965999888023, "eval_call": false}
+{"step": 125, "task_id": "task_0031", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 125, "task_id": "task_0031", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 126, "task_id": "task_0031", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 126, "task_id": "task_0031", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 127, "task_id": "task_0031", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.5602459000074305, "eval_call": false}
+{"step": 127, "task_id": "task_0031", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.423411900002975, "eval_call": false}
+{"step": 128, "task_id": "task_0031", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 128, "task_id": "task_0031", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 129, "task_id": "task_0032", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.5101469000073848, "eval_call": false}
+{"step": 129, "task_id": "task_0032", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 130, "task_id": "task_0032", "event": "REUSE", "key": ["location", "pillow"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 130, "task_id": "task_0032", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.902897899999516, "eval_call": false}
+{"step": 131, "task_id": "task_0032", "event": "REUSE", "key": ["location", "pillow"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 131, "task_id": "task_0032", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 132, "task_id": "task_0032", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 1.2354808999953093, "eval_call": false}
+{"step": 132, "task_id": "task_0032", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 133, "task_id": "task_0033", "event": "COMPUTE", "key": ["location", "cabinet"], "valid": null, "latency": 0.6414702000038233, "eval_call": false}
+{"step": 133, "task_id": "task_0033", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.256716100004269, "eval_call": false}
+{"step": 134, "task_id": "task_0033", "event": "REUSE", "key": ["location", "cabinet"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 134, "task_id": "task_0033", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 135, "task_id": "task_0034", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.6446614000014961, "eval_call": false}
+{"step": 135, "task_id": "task_0034", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 136, "task_id": "task_0034", "event": "REUSE", "key": ["location", "tv"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 136, "task_id": "task_0034", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.698717899998883, "eval_call": false}
+{"step": 137, "task_id": "task_0035", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 121.58952209999552, "eval_call": false}
+{"step": 137, "task_id": "task_0035", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 138, "task_id": "task_0035", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 138, "task_id": "task_0035", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 139, "task_id": "task_0035", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 139, "task_id": "task_0035", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.674733000007109, "eval_call": false}
+{"step": 140, "task_id": "task_0035", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6096194999990985, "eval_call": false}
+{"step": 140, "task_id": "task_0035", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 141, "task_id": "task_0035", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 141, "task_id": "task_0035", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 142, "task_id": "task_0035", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 142, "task_id": "task_0035", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.929619200003799, "eval_call": false}
+{"step": 143, "task_id": "task_0035", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.839778399997158, "eval_call": false}
+{"step": 143, "task_id": "task_0035", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 144, "task_id": "task_0035", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 144, "task_id": "task_0035", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 145, "task_id": "task_0036", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 2.435694500003592, "eval_call": false}
+{"step": 145, "task_id": "task_0036", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.477519399995799, "eval_call": false}
+{"step": 146, "task_id": "task_0036", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 146, "task_id": "task_0036", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 147, "task_id": "task_0036", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 147, "task_id": "task_0036", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 148, "task_id": "task_0036", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.5932977999909781, "eval_call": false}
+{"step": 148, "task_id": "task_0036", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.265757899993332, "eval_call": false}
+{"step": 149, "task_id": "task_0037", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.5661738999915542, "eval_call": false}
+{"step": 149, "task_id": "task_0037", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 150, "task_id": "task_0037", "event": "REUSE", "key": ["location", "fridge"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 150, "task_id": "task_0037", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 151, "task_id": "task_0038", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.7350460000016028, "eval_call": false}
+{"step": 151, "task_id": "task_0038", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.16849289998936, "eval_call": false}
+{"step": 152, "task_id": "task_0038", "event": "REUSE", "key": ["location", "tv"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 152, "task_id": "task_0038", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 153, "task_id": "task_0039", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6021206000004895, "eval_call": false}
+{"step": 153, "task_id": "task_0039", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 154, "task_id": "task_0039", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 154, "task_id": "task_0039", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.7630764999921666, "eval_call": false}
+{"step": 155, "task_id": "task_0039", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 155, "task_id": "task_0039", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 156, "task_id": "task_0039", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6036817999993218, "eval_call": false}
+{"step": 156, "task_id": "task_0039", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 157, "task_id": "task_0039", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 157, "task_id": "task_0039", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.023762099997839, "eval_call": false}
+{"step": 158, "task_id": "task_0039", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 158, "task_id": "task_0039", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 159, "task_id": "task_0039", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.5402940000058152, "eval_call": false}
+{"step": 159, "task_id": "task_0039", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 160, "task_id": "task_0039", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 160, "task_id": "task_0039", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 5.411291700002039, "eval_call": false}
+{"step": 161, "task_id": "task_0040", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.6407651000045007, "eval_call": false}
+{"step": 161, "task_id": "task_0040", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 162, "task_id": "task_0040", "event": "REUSE", "key": ["location", "book"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 162, "task_id": "task_0040", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 163, "task_id": "task_0040", "event": "REUSE", "key": ["location", "book"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 163, "task_id": "task_0040", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.5823814000032144, "eval_call": false}
+{"step": 164, "task_id": "task_0040", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.5917450999986613, "eval_call": false}
+{"step": 164, "task_id": "task_0040", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 165, "task_id": "task_0041", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.5169709000037983, "eval_call": false}
+{"step": 165, "task_id": "task_0041", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 166, "task_id": "task_0041", "event": "REUSE", "key": ["location", "fridge"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 166, "task_id": "task_0041", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.4737919000035618, "eval_call": false}
+{"step": 167, "task_id": "task_0042", "event": "COMPUTE", "key": ["location", "lamp"], "valid": null, "latency": 0.622921000001952, "eval_call": false}
+{"step": 167, "task_id": "task_0042", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 168, "task_id": "task_0042", "event": "REUSE", "key": ["location", "lamp"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 168, "task_id": "task_0042", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 169, "task_id": "task_0043", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6798754999908851, "eval_call": false}
+{"step": 169, "task_id": "task_0043", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 4.805588799994439, "eval_call": false}
+{"step": 170, "task_id": "task_0043", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 170, "task_id": "task_0043", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 171, "task_id": "task_0043", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 171, "task_id": "task_0043", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 172, "task_id": "task_0043", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6338541000004625, "eval_call": false}
+{"step": 172, "task_id": "task_0043", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.062440499998047, "eval_call": false}
+{"step": 173, "task_id": "task_0043", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 173, "task_id": "task_0043", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 174, "task_id": "task_0043", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 174, "task_id": "task_0043", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 175, "task_id": "task_0043", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.5983134999987669, "eval_call": false}
+{"step": 175, "task_id": "task_0043", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.5551591999974335, "eval_call": false}
+{"step": 176, "task_id": "task_0043", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 176, "task_id": "task_0043", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 177, "task_id": "task_0044", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 177, "task_id": "task_0044", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 178, "task_id": "task_0044", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.5691891000024043, "eval_call": false}
+{"step": 178, "task_id": "task_0044", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 1.919424000006984, "eval_call": false}
+{"step": 179, "task_id": "task_0044", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 179, "task_id": "task_0044", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 180, "task_id": "task_0044", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 180, "task_id": "task_0044", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 181, "task_id": "task_0045", "event": "COMPUTE", "key": ["location", "cabinet"], "valid": null, "latency": 0.6125071999995271, "eval_call": false}
+{"step": 181, "task_id": "task_0045", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.825727300005383, "eval_call": false}
+{"step": 182, "task_id": "task_0045", "event": "REUSE", "key": ["location", "cabinet"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 182, "task_id": "task_0045", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 183, "task_id": "task_0046", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.6048773000075016, "eval_call": false}
+{"step": 183, "task_id": "task_0046", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 184, "task_id": "task_0046", "event": "REUSE", "key": ["location", "microwave"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 184, "task_id": "task_0046", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.9318283000029624, "eval_call": false}
+{"step": 185, "task_id": "task_0047", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 2.6736785999964923, "eval_call": false}
+{"step": 185, "task_id": "task_0047", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 186, "task_id": "task_0047", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 186, "task_id": "task_0047", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 187, "task_id": "task_0047", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 187, "task_id": "task_0047", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.6577422999980627, "eval_call": false}
+{"step": 188, "task_id": "task_0047", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7515168999962043, "eval_call": false}
+{"step": 188, "task_id": "task_0047", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 189, "task_id": "task_0047", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 189, "task_id": "task_0047", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 190, "task_id": "task_0047", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 190, "task_id": "task_0047", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.280251900010626, "eval_call": false}
+{"step": 191, "task_id": "task_0047", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6810483000008389, "eval_call": false}
+{"step": 191, "task_id": "task_0047", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 192, "task_id": "task_0047", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 192, "task_id": "task_0047", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 193, "task_id": "task_0048", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.957178800003021, "eval_call": false}
+{"step": 193, "task_id": "task_0048", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.4062713000021176, "eval_call": false}
+{"step": 194, "task_id": "task_0048", "event": "REUSE", "key": ["location", "pillow"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 194, "task_id": "task_0048", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 195, "task_id": "task_0048", "event": "REUSE", "key": ["location", "pillow"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 195, "task_id": "task_0048", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 196, "task_id": "task_0048", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.5338238999975147, "eval_call": false}
+{"step": 196, "task_id": "task_0048", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.7800332000042545, "eval_call": false}
+{"step": 197, "task_id": "task_0049", "event": "COMPUTE", "key": ["location", "microwave"], "valid": null, "latency": 0.6188967999914894, "eval_call": false}
+{"step": 197, "task_id": "task_0049", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 198, "task_id": "task_0049", "event": "REUSE", "key": ["location", "microwave"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 198, "task_id": "task_0049", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 199, "task_id": "task_0050", "event": "COMPUTE", "key": ["location", "lamp"], "valid": null, "latency": 1.2032627000007778, "eval_call": false}
+{"step": 199, "task_id": "task_0050", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 125.29912089998834, "eval_call": false}
+{"step": 200, "task_id": "task_0050", "event": "REUSE", "key": ["location", "lamp"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 200, "task_id": "task_0050", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 201, "task_id": "task_0051", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 1.0709317000000738, "eval_call": false}
+{"step": 201, "task_id": "task_0051", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 202, "task_id": "task_0051", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 202, "task_id": "task_0051", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.5016609000012977, "eval_call": false}
+{"step": 203, "task_id": "task_0051", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 203, "task_id": "task_0051", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 204, "task_id": "task_0051", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 1.1197660000034375, "eval_call": false}
+{"step": 204, "task_id": "task_0051", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 205, "task_id": "task_0051", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 205, "task_id": "task_0051", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.511611800000537, "eval_call": false}
+{"step": 206, "task_id": "task_0051", "event": "REUSE", "key": ["location", "mug"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 206, "task_id": "task_0051", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 207, "task_id": "task_0051", "event": "COMPUTE", "key": ["location", "mug"], "valid": null, "latency": 0.6863430000084918, "eval_call": false}
+{"step": 207, "task_id": "task_0051", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 208, "task_id": "task_0051", "event": "REUSE", "key": ["location", "mug"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 208, "task_id": "task_0051", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.030969399987953, "eval_call": false}
+{"step": 209, "task_id": "task_0052", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.7621289999951841, "eval_call": false}
+{"step": 209, "task_id": "task_0052", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 210, "task_id": "task_0052", "event": "REUSE", "key": ["location", "pillow"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 210, "task_id": "task_0052", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 211, "task_id": "task_0052", "event": "REUSE", "key": ["location", "pillow"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 211, "task_id": "task_0052", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.4441004999971483, "eval_call": false}
+{"step": 212, "task_id": "task_0052", "event": "COMPUTE", "key": ["location", "pillow"], "valid": null, "latency": 0.5273277000087546, "eval_call": false}
+{"step": 212, "task_id": "task_0052", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 213, "task_id": "task_0053", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 1.3350338999880478, "eval_call": false}
+{"step": 213, "task_id": "task_0053", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 214, "task_id": "task_0053", "event": "REUSE", "key": ["location", "fridge"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 214, "task_id": "task_0053", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.3816892000031658, "eval_call": false}
+{"step": 215, "task_id": "task_0054", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 1.3225324000086403, "eval_call": false}
+{"step": 215, "task_id": "task_0054", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 216, "task_id": "task_0054", "event": "REUSE", "key": ["location", "tv"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 216, "task_id": "task_0054", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 217, "task_id": "task_0055", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7847477000032086, "eval_call": false}
+{"step": 217, "task_id": "task_0055", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 1.8226754999923287, "eval_call": false}
+{"step": 218, "task_id": "task_0055", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 218, "task_id": "task_0055", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 219, "task_id": "task_0055", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 219, "task_id": "task_0055", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 220, "task_id": "task_0055", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.7460608000110369, "eval_call": false}
+{"step": 220, "task_id": "task_0055", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.675377600011416, "eval_call": false}
+{"step": 221, "task_id": "task_0055", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 221, "task_id": "task_0055", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 222, "task_id": "task_0055", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 222, "task_id": "task_0055", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 223, "task_id": "task_0055", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.6328483999968739, "eval_call": false}
+{"step": 223, "task_id": "task_0055", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.3003951999999117, "eval_call": false}
+{"step": 224, "task_id": "task_0055", "event": "REUSE", "key": ["location", "plate"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 224, "task_id": "task_0055", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 225, "task_id": "task_0056", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.9775082999985898, "eval_call": false}
+{"step": 225, "task_id": "task_0056", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 226, "task_id": "task_0056", "event": "REUSE", "key": ["location", "book"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 226, "task_id": "task_0056", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.747011100000236, "eval_call": false}
+{"step": 227, "task_id": "task_0056", "event": "REUSE", "key": ["location", "book"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 227, "task_id": "task_0056", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 228, "task_id": "task_0056", "event": "COMPUTE", "key": ["location", "book"], "valid": null, "latency": 0.598141399997985, "eval_call": false}
+{"step": 228, "task_id": "task_0056", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 229, "task_id": "task_0057", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.7099439000012353, "eval_call": false}
+{"step": 229, "task_id": "task_0057", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.4237293000041973, "eval_call": false}
+{"step": 230, "task_id": "task_0057", "event": "REUSE", "key": ["location", "fridge"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 230, "task_id": "task_0057", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 231, "task_id": "task_0058", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.5979051999893272, "eval_call": false}
+{"step": 231, "task_id": "task_0058", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 232, "task_id": "task_0058", "event": "REUSE", "key": ["location", "tv"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 232, "task_id": "task_0058", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 2.7925739000056637, "eval_call": false}
+{"step": 233, "task_id": "task_0059", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.5974297000066144, "eval_call": false}
+{"step": 233, "task_id": "task_0059", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 234, "task_id": "task_0059", "event": "REUSE", "key": ["location", "bowl"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 234, "task_id": "task_0059", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 235, "task_id": "task_0059", "event": "REUSE", "key": ["location", "bowl"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 235, "task_id": "task_0059", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 7.372333399995114, "eval_call": false}
+{"step": 236, "task_id": "task_0059", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.5623692000081064, "eval_call": false}
+{"step": 236, "task_id": "task_0059", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 237, "task_id": "task_0059", "event": "REUSE", "key": ["location", "bowl"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 237, "task_id": "task_0059", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 238, "task_id": "task_0059", "event": "REUSE", "key": ["location", "bowl"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 238, "task_id": "task_0059", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 3.6325732999976026, "eval_call": false}
+{"step": 239, "task_id": "task_0059", "event": "COMPUTE", "key": ["location", "bowl"], "valid": null, "latency": 0.6643595999921672, "eval_call": false}
+{"step": 239, "task_id": "task_0059", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 240, "task_id": "task_0059", "event": "REUSE", "key": ["location", "bowl"], "valid": false, "latency": 0.0, "eval_call": false}
+{"step": 240, "task_id": "task_0059", "event": "REUSE", "key": ["summary"], "valid": false, "latency": 0.0, "eval_call": false}

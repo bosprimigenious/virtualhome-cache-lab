@@ -1,0 +1,135 @@
+{
+  "run_dir": "results/qwen25-7b-60/none_fine",
+  "accuracy": {
+    "location": {
+      "correct": 191,
+      "total": 240,
+      "rate": 0.7958
+    },
+    "summary": {
+      "correct": 115,
+      "total": 240,
+      "rate": 0.4792
+    }
+  },
+  "overall": {
+    "correct": 306,
+    "total": 480
+  },
+  "wrong_fields": {
+    "summary.mug": 80,
+    "summary.book": 79,
+    "summary.plate": 50,
+    "location.container": 49,
+    "summary.microwave": 2,
+    "summary.cabinet": 2,
+    "summary.lamp": 1,
+    "location.room": 1
+  },
+  "examples": {
+    "summary.plate": [
+      {
+        "model": "in bedroom",
+        "gold": "CLEAN in bedroom"
+      },
+      {
+        "model": "in bedroom",
+        "gold": "CLEAN in bedroom"
+      },
+      {
+        "model": "in bedroom",
+        "gold": "CLEAN in bedroom"
+      },
+      {
+        "model": "in bathroom",
+        "gold": "CLEAN in bathroom"
+      }
+    ],
+    "summary.mug": [
+      {
+        "model": "in kitchen",
+        "gold": "CLEAN in kitchen"
+      },
+      {
+        "model": "in kitchen",
+        "gold": "CLEAN in kitchen"
+      },
+      {
+        "model": "in kitchen",
+        "gold": "CLEAN in kitchen"
+      },
+      {
+        "model": "in kitchen",
+        "gold": "CLEAN in kitchen"
+      }
+    ],
+    "summary.lamp": [
+      {
+        "model": "in bedroom",
+        "gold": "OFF in bedroom"
+      }
+    ],
+    "location.container": [
+      {
+        "model": "countertop",
+        "gold": null
+      },
+      {
+        "model": "countertop",
+        "gold": null
+      },
+      {
+        "model": "countertop",
+        "gold": null
+      },
+      {
+        "model": "bathroom",
+        "gold": null
+      }
+    ],
+    "summary.microwave": [
+      {
+        "model": "OFF CLOSED in kitchen",
+        "gold": "OFF OPEN in kitchen"
+      },
+      {
+        "model": "OFF CLOSED in kitchen",
+        "gold": "OFF OPEN in kitchen"
+      }
+    ],
+    "summary.cabinet": [
+      {
+        "model": "CLOSED in kitchen",
+        "gold": "OPEN in kitchen"
+      },
+      {
+        "model": "CLOSED in kitchen",
+        "gold": "OPEN in kitchen"
+      }
+    ],
+    "summary.book": [
+      {
+        "model": "in livingroom",
+        "gold": "IDLE in bedroom"
+      },
+      {
+        "model": "in livingroom",
+        "gold": "IDLE in bedroom"
+      },
+      {
+        "model": "ON in livingroom",
+        "gold": "IDLE in livingroom"
+      },
+      {
+        "model": "ON in livingroom",
+        "gold": "IDLE in livingroom"
+      }
+    ],
+    "location.room": [
+      {
+        "model": "bedroom",
+        "gold": "bathroom"
+      }
+    ]
+  }
+}
