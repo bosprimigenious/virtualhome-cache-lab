@@ -17,9 +17,10 @@ from matplotlib.patches import FancyArrowPatch, FancyBboxPatch  # noqa: E402
 
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei", "DejaVu Sans"]
 plt.rcParams["axes.unicode_minus"] = False
+plt.rcParams["mathtext.fontset"] = "stix"  # italic variables (k) in labels
 
 C_VALID, C_STATE, C_MODEL = "#4C9A7B", "#C8553D", "#E0A84A"
-LABELS = [("fixed-k3_fine", "固定k=3"), ("fixed-k5_fine", "固定k=5"), ("fixed-k10_fine", "固定k=10"),
+LABELS = [("fixed-k3_fine", "固定$k$=3"), ("fixed-k5_fine", "固定$k$=5"), ("fixed-k10_fine", "固定$k$=10"),
           ("dependency_fine", "依赖·细粒度"), ("dependency_coarse", "依赖·粗粒度")]
 
 
