@@ -156,12 +156,12 @@ def B(text):
 def heading(text, level):
     if level == 1:  # 一级标题：Heading 2 样式，小四黑体
         p = paragraph([(text, {"east": "黑体", "latin": "Arial", "bold": True})], indent=False, size=12,
-                      after=6, keep=True, style="Heading 2")
+                      before=12, after=6, keep=True, style="Heading 2")
         p.paragraph_format.line_spacing = 1.0
         return p
     # 二级标题：五号黑体
     return paragraph([(text, {"east": "黑体", "latin": "Arial", "bold": True})], indent=False, keep=True,
-                     style="Normal")
+                     before=6, after=2, style="Normal")
 
 
 FIG_NO, TAB_NO = [0], [0]
@@ -216,6 +216,17 @@ def table(en, zh, header, rows, widths, wide=False):
     t.alignment = WD_TABLE_ALIGNMENT.CENTER
     t.autofit = False
     tblPr = t._element.tblPr
+    for gc, w in zip(t._element.tblGrid.findall(qn("w:gridCol")), widths):
+        gc.set(qn("w:w"), str(int(Cm(w).twips)))
+    tblW = tblPr.find(qn("w:tblW"))
+    if tblW is None:
+        tblW = OxmlElement("w:tblW")
+        tblPr.append(tblW)
+    tblW.set(qn("w:w"), str(int(sum(Cm(w).twips for w in widths))))
+    tblW.set(qn("w:type"), "dxa")
+    layout = OxmlElement("w:tblLayout")
+    layout.set(qn("w:type"), "fixed")
+    tblPr.append(layout)
     tb = OxmlElement("w:tblBorders")
     for side in ("top", "left", "bottom", "right", "insideH", "insideV"):
         el = OxmlElement(f"w:{side}")
@@ -249,6 +260,11 @@ def table(en, zh, header, rows, widths, wide=False):
                 border(cell, **sides)
             cell.width = Cm(widths[c])
         t.rows[r]._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
+    order = ["tblStyle", "tblpPr", "tblOverlap", "bidiVisual", "tblStyleRowBandSize", "tblStyleColBandSize", "tblW",
+             "jc", "tblCellSpacing", "tblInd", "tblBorders", "shd", "tblLayout", "tblCellMar", "tblLook"]
+    kids = sorted(tblPr, key=lambda e: order.index(e.tag.split("}")[1]))
+    for e in kids:
+        tblPr.append(e)  # re-append in schema order
     paragraph("", indent=False, size=6, style="Normal")
     if wide:
         columns(2)
@@ -378,15 +394,15 @@ paragraph(f"数据规模见表1。指导书要求“评测使用全部5个会话
           f"结果对齐（4.2节）。会话内有{len(jumps)}处相邻任务的状态不连续（后一任务的初始图与前一任务的末状态不同），框架在"
           f"任务交界处同样计算状态差分，依赖失效会把这类跳变当作普通状态变化处理，无需额外处理。")
 table("Dataset and experiment setting", "数据集与实验设置", ["项目", "数值"], [
-    ["会话数 / 任务数", f"{D60['sessions']} / {D60['tasks_used']}（每会话{D60['tasks_per_session'][0]}个）"],
+    ["会话数/任务数", f"{D60['sessions']} / {D60['tasks_used']}（每会话{D60['tasks_per_session'][0]}个）"],
     ["动作步数", D60["steps"]],
-    ["每种策略的请求数（位置描述 + 环境摘要）", f"{REQ}（{REQ // 2} + {REQ // 2}）"],
-    ["状态图规模（节点 / 边）", f"{D60['nodes']} / {D60['edges']}"],
+    ["每种策略请求数", f"{REQ}（位置{REQ // 2}，摘要{REQ // 2}）"],
+    ["状态图节点/边", f"{D60['nodes']} / {D60['edges']}"],
     ["房间", "、".join(D60["rooms"])],
-    ["同类多实例的物体", "、".join(f"{k}×{v}" for k, v in dup.items())],
+    ["同类多实例物体", "、".join(f"{k}×{v}" for k, v in dup.items())],
     ["动作分布", "、".join(f"{k.strip('[]')} {v}" for k, v in D60["actions"].items())],
-    ["会话内状态不连续处", len(jumps)],
-], widths=[3.0, 5.4])
+    ["会话内状态跳变", f"{len(jumps)}处"],
+], widths=[2.8, 5.6])
 
 heading("3.2 缓存条目与三种策略", 2)
 paragraph("缓存条目由实验包的CacheEntry定义，记录键（位置描述为(\"location\", 物体)，环境摘要为(\"summary\",)）、"
