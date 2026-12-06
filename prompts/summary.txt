@@ -11,6 +11,7 @@ Return a JSON object summarizing the state of the following salient objects:
 For each object, use the form "<STATES> in <room>": its current states in upper case, then the room it is in
 (the room only, not the container or furniture), e.g. "CLOSED in kitchen", "OFF CLOSED in kitchen".
 If the object has no states, write only "in <room>". If an object is not present, use null.
+If several objects share a class name, describe only the one with the smallest id, e.g. cabinet(7) rather than cabinet(9).
 
 Example output:
 {{"fridge": "CLOSED in kitchen", "microwave": "OFF CLOSED in kitchen", "book": "in livingroom"}}

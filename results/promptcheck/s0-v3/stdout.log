@@ -1,0 +1,21 @@
+[run] session 0
+{
+  "total_events": 96,
+  "reuse_events": 0,
+  "compute_events": 96,
+  "eval_events": 0,
+  "invalidate_events": 0,
+  "valid_reuse": 0,
+  "stale_reuse": 0,
+  "valid_reuse_rate": 0.0,
+  "stale_reuse_rate": 0.0,
+  "llm_calls": 96,
+  "llm_latency_total": 309.82599250008934,
+  "llm_latency_avg": 3.2273540885425973,
+  "strategy": "none",
+  "granularity": "fine",
+  "backend": "openai",
+  "oracle": "gold",
+  "k": null
+}
+Wrote results\promptcheck\s0-v3\trace_none_fine_openai.jsonl and results\promptcheck\s0-v3\summary_none_fine_openai.json

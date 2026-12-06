@@ -59,6 +59,8 @@ def normalize_value(v: Any) -> str:
     if not isinstance(v, str):
         v = json.dumps(v, sort_keys=True)
     s = v.casefold().strip()
+    # node ids as printed in the prompt's graph text: "cabinet(7)" == "cabinet"
+    s = re.sub(r"\s*\(\s*\d+\s*\)", "", s)
     for phrase, canon in _ALIAS.items():  # multi-word aliases inside a phrase
         if " " in phrase or "_" in phrase:
             s = re.sub(r"\b" + re.escape(phrase) + r"\b", canon, s)
