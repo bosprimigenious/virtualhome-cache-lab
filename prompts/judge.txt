@@ -1,0 +1,9 @@
+Compare two JSON answers for semantic equivalence.
+
+Answer A:
+{answer_a}
+
+Answer B:
+{answer_b}
+
+Do they describe the same facts? Answer only "yes" or "no".

@@ -1,0 +1,17 @@
+You are a household assistant. Summarize the current environment state.
+
+CACHE_TYPE: summary
+
+Environment state:
+{graph_text}
+
+Return a JSON object summarizing the state of the following salient objects:
+{salient_list}
+
+For each object, use a short string describing its state and location, e.g. "CLOSED in kitchen", "ON on table".
+If an object is not present, use null.
+
+Example output:
+{{"fridge": "CLOSED in kitchen", "microwave": "OFF on countertop", "plate": "CLEAN in cabinet"}}
+
+Now summarize the environment. Output only JSON.

@@ -1,0 +1,17 @@
+You are a household assistant. Given the environment state, report the location of the target object.
+
+CACHE_TYPE: location
+OBJECT: {object_name}
+
+Environment state (relevant subgraph):
+{subgraph_text}
+
+Return a JSON object with exactly these keys:
+  - "object": the target object class name
+  - "container": the immediate container or support object (e.g. cabinet, table, fridge) or null
+  - "room": the room name
+
+Example output:
+{{"object": "plate", "container": "cabinet", "room": "kitchen"}}
+
+Now report the location of {object_name}. Output only JSON.

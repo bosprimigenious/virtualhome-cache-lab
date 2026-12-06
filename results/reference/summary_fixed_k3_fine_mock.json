@@ -1,0 +1,19 @@
+{
+  "total_events": 320,
+  "reuse_events": 196,
+  "compute_events": 124,
+  "eval_events": 0,
+  "invalidate_events": 0,
+  "valid_reuse": 135,
+  "stale_reuse": 61,
+  "valid_reuse_rate": 0.6887755102040817,
+  "stale_reuse_rate": 0.3112244897959184,
+  "llm_calls": 124,
+  "llm_latency_total": 6.199999999999986,
+  "llm_latency_avg": 0.049999999999999885,
+  "strategy": "fixed",
+  "granularity": "fine",
+  "backend": "mock",
+  "oracle": "gold",
+  "k": 3
+}

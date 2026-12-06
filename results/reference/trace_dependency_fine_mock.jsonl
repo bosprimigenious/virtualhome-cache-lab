@@ -1,0 +1,109 @@
+{"step": 1, "task_id": "task_0000", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 1, "task_id": "task_0000", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 2, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 2, "task_id": "task_0000", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 2, "task_id": "task_0000", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 3, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 3, "task_id": "task_0000", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 3, "task_id": "task_0000", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 4, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 4, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 4, "task_id": "task_0000", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 4, "task_id": "task_0000", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 5, "task_id": "task_0001", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 5, "task_id": "task_0001", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 6, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 6, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 6, "task_id": "", "event": "INVALIDATE", "key": ["location", "fridge"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 6, "task_id": "task_0001", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 6, "task_id": "task_0001", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 7, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 7, "task_id": "task_0002", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 7, "task_id": "task_0002", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 8, "task_id": "", "event": "INVALIDATE", "key": ["location", "tv"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 8, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 8, "task_id": "task_0002", "event": "COMPUTE", "key": ["location", "tv"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 8, "task_id": "task_0002", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 9, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 9, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 9, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 10, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 10, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 10, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 10, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 11, "task_id": "task_0003", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 11, "task_id": "task_0003", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 12, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 12, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 12, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 12, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 13, "task_id": "", "event": "INVALIDATE", "key": ["location", "fridge"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 13, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 13, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 13, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 13, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 14, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 14, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 14, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 14, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 15, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 15, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 15, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 15, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 16, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 16, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 16, "task_id": "task_0003", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 16, "task_id": "task_0003", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 17, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 17, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 17, "task_id": "task_0004", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 17, "task_id": "task_0004", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 18, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 18, "task_id": "task_0004", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 18, "task_id": "task_0004", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 19, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 19, "task_id": "task_0004", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 19, "task_id": "task_0004", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 20, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 20, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 20, "task_id": "task_0004", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 20, "task_id": "task_0004", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 21, "task_id": "task_0005", "event": "COMPUTE", "key": ["location", "fridge"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 21, "task_id": "task_0005", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 22, "task_id": "task_0005", "event": "REUSE", "key": ["location", "fridge"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 22, "task_id": "task_0005", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 23, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 23, "task_id": "task_0006", "event": "REUSE", "key": ["location", "tv"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 23, "task_id": "task_0006", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 24, "task_id": "task_0006", "event": "REUSE", "key": ["location", "tv"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 24, "task_id": "task_0006", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 25, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 25, "task_id": "task_0007", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 25, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 26, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 26, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 26, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 26, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 27, "task_id": "task_0007", "event": "REUSE", "key": ["location", "plate"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 27, "task_id": "task_0007", "event": "REUSE", "key": ["summary"], "valid": true, "latency": 0.0, "eval_call": false}
+{"step": 28, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 28, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 28, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 28, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 29, "task_id": "", "event": "INVALIDATE", "key": ["location", "fridge"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 29, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 29, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 29, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 29, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 30, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 30, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 30, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 30, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 31, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 31, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 31, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 31, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 32, "task_id": "", "event": "INVALIDATE", "key": ["location", "plate"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 32, "task_id": "", "event": "INVALIDATE", "key": ["summary"], "valid": null, "latency": 0.0, "eval_call": false}
+{"step": 32, "task_id": "task_0007", "event": "COMPUTE", "key": ["location", "plate"], "valid": null, "latency": 0.05, "eval_call": false}
+{"step": 32, "task_id": "task_0007", "event": "COMPUTE", "key": ["summary"], "valid": null, "latency": 0.05, "eval_call": false}
