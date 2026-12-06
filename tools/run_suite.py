@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -51,7 +52,7 @@ def main() -> None:
     p.add_argument("--out-root", required=True)
     p.add_argument("--base-url")
     p.add_argument("--model", default="Qwen2.5-7B-Instruct")
-    p.add_argument("--api-key", default="EMPTY")
+    p.add_argument("--api-key", default=os.environ.get("QWEN_API_KEY", "EMPTY"), help="default: $QWEN_API_KEY")
     p.add_argument("--only", nargs="*", help="labels to run, e.g. none_fine dependency_fine")
     args = p.parse_args()
 

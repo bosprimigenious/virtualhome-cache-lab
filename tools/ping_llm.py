@@ -5,6 +5,7 @@
 """
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -18,7 +19,7 @@ from llm.client import LLMClient  # noqa: E402
 p = argparse.ArgumentParser()
 p.add_argument("--base-url", required=True)
 p.add_argument("--model", default="Qwen2.5-7B-Instruct")
-p.add_argument("--api-key", default="EMPTY")
+p.add_argument("--api-key", default=os.environ.get("QWEN_API_KEY", "EMPTY"), help="default: $QWEN_API_KEY")
 a = p.parse_args()
 
 client = LLMClient(base_url=a.base_url, api_key=a.api_key, model=a.model)
