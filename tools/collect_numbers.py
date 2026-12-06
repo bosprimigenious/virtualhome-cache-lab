@@ -94,6 +94,8 @@ def main() -> None:
             out[name + "_stale_split"] = jload(res / folder / "stale_split.json")
             ae = jload(res / folder / "answer_errors_none.json")
             out[name + "_answer_accuracy"] = {k: ae[k] for k in ("accuracy", "overall", "wrong_fields", "examples")}
+            out[name + "_error_types"] = {l: jload(res / folder / f"error_types_{l}.json")
+                                          for l in ("none_fine", "dependency_fine")}
 
     out["audit"] = {label: jload(res / "audit60" / f"{AUDIT[label]}.json") for label in AUDIT}
     out["audit_fine_with_states"] = jload(res / "audit60" / "dependency-fine-with-states.json")

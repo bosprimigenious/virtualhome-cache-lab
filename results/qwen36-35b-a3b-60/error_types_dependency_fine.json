@@ -1,0 +1,31 @@
+{
+  "config": "dependency_fine",
+  "run": "results\\qwen36-35b-a3b-60",
+  "events": {
+    "location.other": 5
+  },
+  "examples": {
+    "location.container": {
+      "field": "container",
+      "model": "character",
+      "gold": null
+    },
+    "location.room": {
+      "field": "room",
+      "model": "kitchen",
+      "gold": "livingroom"
+    }
+  },
+  "fields": [
+    {
+      "field": "location",
+      "type": "location.room",
+      "count": 3
+    },
+    {
+      "field": "location",
+      "type": "location.container",
+      "count": 2
+    }
+  ]
+}

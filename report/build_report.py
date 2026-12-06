@@ -177,7 +177,7 @@ def figure(path, en, zh, wide=False):
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p.paragraph_format.keep_with_next = True
     p.paragraph_format.space_before = Pt(4)
-    p.add_run().add_picture(str(path), width=Cm(15.5 if wide else COL_CM - 0.4))
+    p.add_run().add_picture(str(path), width=Cm(13.5 if wide else COL_CM - 0.4))
     paragraph([(f"Fig. {FIG_NO[0]}  {en}", {"size": 9})], indent=False, align=WD_ALIGN_PARAGRAPH.CENTER,
               size=9, keep=True, style="Normal")
     paragraph([(f"图{FIG_NO[0]}  {zh}", {"size": 9})], indent=False, align=WD_ALIGN_PARAGRAPH.CENTER,
@@ -336,6 +336,11 @@ miss_k = [aud(l, "missed_invalidation") for l in ("fixed-k3_fine", "fixed-k5_fin
 false_k = [aud(l, "false_invalidation") for l in ("fixed-k3_fine", "fixed-k5_fine", "fixed-k10_fine")]
 jumps = D60["within_session_discontinuities"]
 dup = D60["duplicate_classes"]
+ET7n, ET7f = N["qwen7b_error_types"]["none_fine"], N["qwen7b_error_types"]["dependency_fine"]
+etype = lambda et, t, field=None: sum(x["count"] for x in et["fields"] if x["type"] == t and field in (None, x["field"]))  # noqa: E731
+fmt_only = ET7f["events"].get("summary.only_extra_container", 0)
+real_err7 = S7[fine]["model_error"] - fmt_only
+assert fmt_only + real_err7 == Q[fine]["stale_reuse"] and S7[fine]["state_stale"] == 0
 
 # ---------------------------------------------------------------- title (template header, one column)
 p = paragraph([("实践任务题目：", {"size": 16, "east": "黑体", "bold": True}),
@@ -544,6 +549,11 @@ paragraph(f"两个模型的判定序列与Mock逐事件相同，因此“漏失�
           f"Qwen2.5-7B下细粒度为{S7[fine]['model_error']}次，qwen3.6-35b-a3b下仅{S35[fine]['model_error']}次。"
           f"也就是说，缓存策略决定会不会把过期信息交给智能体，模型能力决定被缓存的答案本身是否正确，"
           f"细粒度依赖失效在两个模型上都没有引入过期信息。")
+xc = ET7f["examples"]["extra_container"]
+paragraph(f"进一步看Qwen2.5-7B细粒度的{S7[fine]['model_error']}次“答案原错”：其中{fmt_only}次只是摘要多写了容器"
+          f"（如gold为“{xc['gold']}”，模型回答“{xc['model']}”），状态和房间都正确，但违反了提示中“只写房间”的要求，"
+          f"按3.5节的规则判为不等价；其余{real_err7}次为实例混淆、状态错误和编造容器（见4.7节）。判定规则没有因此放宽；"
+          f"若不计多写容器，细粒度的错误复用为{real_err7}次（{pct(real_err7 / Q[fine]['reuse_events'])}）。")
 
 heading("4.5 失效判定的准确率分析", 2)
 rows = [[NAME[l], aud(l, "correct_retention"), aud(l, "missed_invalidation"), aud(l, "correct_invalidation"),
@@ -598,10 +608,16 @@ figure(FIG_MOCK / "fig_granularity.png", "Fine versus coarse dependencies by req
 
 heading("4.7 模型答案质量与换模型对照", 2)
 ex7 = A7["examples"]
-paragraph(f"Qwen2.5-7B的摘要错误集中在漏写状态和选错实例：如盘子应为“{ex7['summary.plate'][0]['gold']}”，模型回答"
-          f"“{ex7['summary.plate'][0]['model']}”；书有两个实例，书的错误中约半数描述的是id较大的另一个实例"
-          f"（如“{ex7['summary.book'][0]['model']}”，gold为“{ex7['summary.book'][0]['gold']}”）。位置描述的错误主要是编造容器（gold无容器时回答"
-          f"“{ex7['location.container'][0]['model']}”）。qwen3.6-35b-a3b的{A35['wrong_fields']['location.room']}次房间错误"
+ex = ET7n["examples"]
+n_loc_err = A7["accuracy"]["location"]["total"] - A7["accuracy"]["location"]["correct"]
+n_sum_err = A7["accuracy"]["summary"]["total"] - A7["accuracy"]["summary"]["correct"]
+paragraph(f"Qwen2.5-7B在无缓存时位置描述错{n_loc_err}次、摘要错{n_sum_err}次。摘要的错误按字段计分为四类："
+          f"多写容器{etype(ET7n, 'extra_container')}处，如gold为“{ex['extra_container']['gold']}”，模型回答"
+          f"“{ex['extra_container']['model']}”；实例混淆{etype(ET7n, 'wrong_room')}处，全部是书——书有两个实例，gold描述id较小的一个，"
+          f"书的{wf7['summary.book']}处错误中有{etype(ET7n, 'wrong_room', 'book')}处描述的是另一个实例"
+          f"（如“{ex['wrong_room']['model']}”，gold为“{ex['wrong_room']['gold']}”）；漏写状态{etype(ET7n, 'missing_state')}处，"
+          f"如“{ex['missing_state']['model']}”（gold为“{ex['missing_state']['gold']}”）；写错或编造状态{etype(ET7n, 'wrong_state')}处。"
+          f"位置描述的错误主要是编造容器（gold无容器时回答“{ex['location.container']['model']}”）。qwen3.6-35b-a3b的{A35['wrong_fields']['location.room']}次房间错误"
           f"全部发生在物体被角色持有时：角色拿着物体走到别的房间后，模型报告新房间，而gold仍是原房间。")
 table("Answer accuracy without caching", "无缓存时模型答案的正确率",
       ["模型", "位置描述", "环境摘要", "主要错误字段"],

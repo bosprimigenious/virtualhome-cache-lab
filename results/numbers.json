@@ -617,6 +617,209 @@
       ]
     }
   },
+  "qwen7b_error_types": {
+    "none_fine": {
+      "config": "none_fine",
+      "run": "results\\qwen25-7b-60",
+      "events": {
+        "summary.other": 86,
+        "location.other": 49,
+        "summary.only_extra_container": 39
+      },
+      "examples": {
+        "missing_state": {
+          "field": "mug",
+          "model": "in kitchen",
+          "gold": "CLEAN in kitchen"
+        },
+        "location.container": {
+          "field": "container",
+          "model": "countertop",
+          "gold": null
+        },
+        "wrong_state": {
+          "field": "cabinet",
+          "model": "CLOSED in kitchen",
+          "gold": "OPEN in kitchen"
+        },
+        "extra_container": {
+          "field": "mug",
+          "model": "CLEAN ON countertop in kitchen",
+          "gold": "CLEAN in kitchen"
+        },
+        "wrong_room": {
+          "field": "book",
+          "model": "in livingroom",
+          "gold": "IDLE in bedroom"
+        },
+        "location.room": {
+          "field": "room",
+          "model": "bedroom",
+          "gold": "bathroom"
+        }
+      },
+      "fields": [
+        {
+          "field": "location",
+          "type": "location.container",
+          "count": 49
+        },
+        {
+          "field": "book",
+          "type": "wrong_room",
+          "count": 41
+        },
+        {
+          "field": "mug",
+          "type": "extra_container",
+          "count": 39
+        },
+        {
+          "field": "plate",
+          "type": "missing_state",
+          "count": 29
+        },
+        {
+          "field": "mug",
+          "type": "wrong_state",
+          "count": 28
+        },
+        {
+          "field": "book",
+          "type": "extra_container",
+          "count": 24
+        },
+        {
+          "field": "plate",
+          "type": "extra_container",
+          "count": 21
+        },
+        {
+          "field": "book",
+          "type": "wrong_state",
+          "count": 14
+        },
+        {
+          "field": "mug",
+          "type": "missing_state",
+          "count": 13
+        },
+        {
+          "field": "cabinet",
+          "type": "wrong_state",
+          "count": 2
+        },
+        {
+          "field": "microwave",
+          "type": "wrong_state",
+          "count": 2
+        },
+        {
+          "field": "lamp",
+          "type": "missing_state",
+          "count": 1
+        },
+        {
+          "field": "location",
+          "type": "location.room",
+          "count": 1
+        }
+      ]
+    },
+    "dependency_fine": {
+      "config": "dependency_fine",
+      "run": "results\\qwen25-7b-60",
+      "events": {
+        "summary.other": 29,
+        "location.other": 14,
+        "summary.only_extra_container": 80
+      },
+      "examples": {
+        "missing_state": {
+          "field": "plate",
+          "model": "in bedroom",
+          "gold": "CLEAN in bedroom"
+        },
+        "location.container": {
+          "field": "container",
+          "model": "countertop",
+          "gold": null
+        },
+        "wrong_state": {
+          "field": "cabinet",
+          "model": "CLOSED in kitchen",
+          "gold": "OPEN in kitchen"
+        },
+        "extra_container": {
+          "field": "mug",
+          "model": "CLEAN ON countertop in kitchen",
+          "gold": "CLEAN in kitchen"
+        },
+        "wrong_room": {
+          "field": "book",
+          "model": "in livingroom",
+          "gold": "IDLE in bedroom"
+        }
+      },
+      "fields": [
+        {
+          "field": "mug",
+          "type": "extra_container",
+          "count": 80
+        },
+        {
+          "field": "book",
+          "type": "extra_container",
+          "count": 62
+        },
+        {
+          "field": "plate",
+          "type": "extra_container",
+          "count": 32
+        },
+        {
+          "field": "book",
+          "type": "wrong_room",
+          "count": 15
+        },
+        {
+          "field": "location",
+          "type": "location.container",
+          "count": 14
+        },
+        {
+          "field": "mug",
+          "type": "wrong_state",
+          "count": 9
+        },
+        {
+          "field": "book",
+          "type": "wrong_state",
+          "count": 7
+        },
+        {
+          "field": "plate",
+          "type": "missing_state",
+          "count": 6
+        },
+        {
+          "field": "mug",
+          "type": "missing_state",
+          "count": 4
+        },
+        {
+          "field": "cabinet",
+          "type": "wrong_state",
+          "count": 1
+        },
+        {
+          "field": "microwave",
+          "type": "wrong_state",
+          "count": 1
+        }
+      ]
+    }
+  },
   "qwen35b": {
     "none_fine": {
       "llm_calls": 480,
@@ -868,6 +1071,81 @@
         {
           "model": "character",
           "gold": null
+        }
+      ]
+    }
+  },
+  "qwen35b_error_types": {
+    "none_fine": {
+      "config": "none_fine",
+      "run": "results\\qwen36-35b-a3b-60",
+      "events": {
+        "location.other": 16,
+        "summary.other": 1
+      },
+      "examples": {
+        "location.room": {
+          "field": "room",
+          "model": "kitchen",
+          "gold": "bedroom"
+        },
+        "wrong_room": {
+          "field": "sink",
+          "model": "OFF in bathroom",
+          "gold": "OFF in kitchen"
+        },
+        "location.container": {
+          "field": "container",
+          "model": "character",
+          "gold": null
+        }
+      },
+      "fields": [
+        {
+          "field": "location",
+          "type": "location.room",
+          "count": 15
+        },
+        {
+          "field": "sink",
+          "type": "wrong_room",
+          "count": 1
+        },
+        {
+          "field": "location",
+          "type": "location.container",
+          "count": 1
+        }
+      ]
+    },
+    "dependency_fine": {
+      "config": "dependency_fine",
+      "run": "results\\qwen36-35b-a3b-60",
+      "events": {
+        "location.other": 5
+      },
+      "examples": {
+        "location.container": {
+          "field": "container",
+          "model": "character",
+          "gold": null
+        },
+        "location.room": {
+          "field": "room",
+          "model": "kitchen",
+          "gold": "livingroom"
+        }
+      },
+      "fields": [
+        {
+          "field": "location",
+          "type": "location.room",
+          "count": 3
+        },
+        {
+          "field": "location",
+          "type": "location.container",
+          "count": 2
         }
       ]
     }

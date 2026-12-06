@@ -1,0 +1,42 @@
+{
+  "config": "none_fine",
+  "run": "results\\qwen36-35b-a3b-60",
+  "events": {
+    "location.other": 16,
+    "summary.other": 1
+  },
+  "examples": {
+    "location.room": {
+      "field": "room",
+      "model": "kitchen",
+      "gold": "bedroom"
+    },
+    "wrong_room": {
+      "field": "sink",
+      "model": "OFF in bathroom",
+      "gold": "OFF in kitchen"
+    },
+    "location.container": {
+      "field": "container",
+      "model": "character",
+      "gold": null
+    }
+  },
+  "fields": [
+    {
+      "field": "location",
+      "type": "location.room",
+      "count": 15
+    },
+    {
+      "field": "sink",
+      "type": "wrong_room",
+      "count": 1
+    },
+    {
+      "field": "location",
+      "type": "location.container",
+      "count": 1
+    }
+  ]
+}
