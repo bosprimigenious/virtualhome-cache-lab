@@ -53,6 +53,7 @@ def main() -> None:
     p.add_argument("--base-url")
     p.add_argument("--model", default="Qwen2.5-7B-Instruct")
     p.add_argument("--api-key", default=os.environ.get("QWEN_API_KEY", "EMPTY"), help="default: $QWEN_API_KEY")
+    p.add_argument("--extra-body", help='JSON passed to the provider, e.g. {"enable_thinking": false}')
     p.add_argument("--only", nargs="*", help="labels to run, e.g. none_fine dependency_fine")
     args = p.parse_args()
 
@@ -61,7 +62,8 @@ def main() -> None:
     combined = out_root / "all"
     combined.mkdir(exist_ok=True)
     manifest = {"backend": args.backend, "data_dir": args.data_dir, "model": args.model,
-                "base_url": args.base_url, "runs": []}
+                "base_url": args.base_url, "extra_body": args.extra_body,
+                "temperature": 0.0, "max_tokens": 256, "oracle": "gold", "runs": []}
 
     for name, extra in CONFIGS:
         label = label_of(name, extra)
@@ -78,7 +80,10 @@ def main() -> None:
                 sys.exit("--base-url is required for the openai backend")
             common += ["--base-url", args.base_url, "--model", args.model, "--api-key", args.api_key]
             cmd = [sys.executable, str(ROOT / "tools" / "logged_run.py"),
-                   "--log", str(run_dir / "llm_log.jsonl"), "--"] + extra + common
+                   "--log", str(run_dir / "llm_log.jsonl")]
+            if args.extra_body:
+                cmd += ["--extra-body", args.extra_body]
+            cmd += ["--"] + extra + common
         else:
             cmd = [sys.executable, str(ROOT / "run_experiment.py")] + extra + common
         shown = [c if i == 0 or cmd[i - 1] != "--api-key" else "***" for i, c in enumerate(cmd)]

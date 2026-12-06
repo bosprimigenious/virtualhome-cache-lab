@@ -73,7 +73,9 @@ def normalize_value(v: Any) -> str:
     return " ".join(sorted(s.split()))
 
 
-_ARTICLES = {"the", "a", "an"}
+# articles, the connective "and", and IDLE (the generator's placeholder for an
+# object without states, data/gen_trajectories.py) carry no information
+_ARTICLES = {"the", "a", "an", "and", "idle"}
 
 
 def _singular(w: str) -> str:

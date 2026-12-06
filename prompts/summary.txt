@@ -8,10 +8,11 @@ Environment state:
 Return a JSON object summarizing the state of the following salient objects:
 {salient_list}
 
-For each object, use a short string describing its state and location, e.g. "CLOSED in kitchen", "ON on table".
-If an object is not present, use null.
+For each object, use the form "<STATES> in <room>": its current states in upper case, then the room it is in
+(the room only, not the container or furniture), e.g. "CLOSED in kitchen", "OFF CLOSED in kitchen".
+If the object has no states, write only "in <room>". If an object is not present, use null.
 
 Example output:
-{{"fridge": "CLOSED in kitchen", "microwave": "OFF on countertop", "plate": "CLEAN in cabinet"}}
+{{"fridge": "CLOSED in kitchen", "microwave": "OFF CLOSED in kitchen", "book": "in livingroom"}}
 
 Now summarize the environment. Output only JSON.
