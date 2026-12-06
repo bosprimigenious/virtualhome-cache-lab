@@ -1,0 +1,25 @@
+[run] session 0
+[run] session 1
+[run] session 2
+[run] session 3
+[run] session 4
+{
+  "total_events": 480,
+  "reuse_events": 397,
+  "compute_events": 83,
+  "eval_events": 0,
+  "invalidate_events": 0,
+  "valid_reuse": 195,
+  "stale_reuse": 202,
+  "valid_reuse_rate": 0.491183879093199,
+  "stale_reuse_rate": 0.5088161209068011,
+  "llm_calls": 83,
+  "llm_latency_total": 4.149999999999993,
+  "llm_latency_avg": 0.04999999999999992,
+  "strategy": "fixed",
+  "granularity": "fine",
+  "backend": "mock",
+  "oracle": "gold",
+  "k": 10
+}
+Wrote D:\Big_3_Term\CS\final\lab-run\work\results\mock60\fixed-k10_fine\trace_fixed_fine_mock.jsonl and D:\Big_3_Term\CS\final\lab-run\work\results\mock60\fixed-k10_fine\summary_fixed_fine_mock.json

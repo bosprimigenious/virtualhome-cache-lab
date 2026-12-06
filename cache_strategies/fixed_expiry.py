@@ -1,6 +1,6 @@
 """Fixed-step expiry cache.
 
-【学生任务】补全 _should_reuse 的过期判定。
+【学生任务】补全 _should_reuse 的过期判定。（已完成）
 """
 from __future__ import annotations
 
@@ -15,8 +15,8 @@ class FixedExpiryStrategy(CacheStrategy):
         self.k = k
 
     def _should_reuse(self, entry: CacheEntry, step: int) -> bool:
-        """TODO（学生实现）：条目在生成后 k 步内有效，超过即重新推理。
+        """条目在生成后 k 步内有效（step - created_step < k），超过即重新推理。
 
         提示：entry.created_step 记录了条目生成时的全局步数。
         """
-        raise NotImplementedError("TODO: 实现固定步数过期判定")
+        return step - entry.created_step < self.k

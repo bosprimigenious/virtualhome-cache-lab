@@ -1,0 +1,132 @@
+{
+  "backend": "mock",
+  "data_dir": "data60",
+  "model": "Qwen2.5-7B-Instruct",
+  "base_url": null,
+  "runs": [
+    {
+      "label": "none_fine",
+      "command": [
+        "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\run_experiment.py",
+        "--strategy",
+        "none",
+        "--backend",
+        "mock",
+        "--oracle",
+        "gold",
+        "--data-dir",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\data60",
+        "--out-dir",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\results\\mock60\\none_fine"
+      ],
+      "wall_seconds": 1.6,
+      "llm_calls": 480
+    },
+    {
+      "label": "fixed-k3_fine",
+      "command": [
+        "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\run_experiment.py",
+        "--strategy",
+        "fixed",
+        "--k",
+        "3",
+        "--backend",
+        "mock",
+        "--oracle",
+        "gold",
+        "--data-dir",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\data60",
+        "--out-dir",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\results\\mock60\\fixed-k3_fine"
+      ],
+      "wall_seconds": 1.6,
+      "llm_calls": 183
+    },
+    {
+      "label": "fixed-k5_fine",
+      "command": [
+        "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\run_experiment.py",
+        "--strategy",
+        "fixed",
+        "--k",
+        "5",
+        "--backend",
+        "mock",
+        "--oracle",
+        "gold",
+        "--data-dir",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\data60",
+        "--out-dir",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\results\\mock60\\fixed-k5_fine"
+      ],
+      "wall_seconds": 1.6,
+      "llm_calls": 124
+    },
+    {
+      "label": "fixed-k10_fine",
+      "command": [
+        "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\run_experiment.py",
+        "--strategy",
+        "fixed",
+        "--k",
+        "10",
+        "--backend",
+        "mock",
+        "--oracle",
+        "gold",
+        "--data-dir",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\data60",
+        "--out-dir",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\results\\mock60\\fixed-k10_fine"
+      ],
+      "wall_seconds": 1.6,
+      "llm_calls": 83
+    },
+    {
+      "label": "dependency_fine",
+      "command": [
+        "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\run_experiment.py",
+        "--strategy",
+        "dependency",
+        "--granularity",
+        "fine",
+        "--backend",
+        "mock",
+        "--oracle",
+        "gold",
+        "--data-dir",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\data60",
+        "--out-dir",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\results\\mock60\\dependency_fine"
+      ],
+      "wall_seconds": 1.6,
+      "llm_calls": 196
+    },
+    {
+      "label": "dependency_coarse",
+      "command": [
+        "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\run_experiment.py",
+        "--strategy",
+        "dependency",
+        "--granularity",
+        "coarse",
+        "--backend",
+        "mock",
+        "--oracle",
+        "gold",
+        "--data-dir",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\data60",
+        "--out-dir",
+        "D:\\Big_3_Term\\CS\\final\\lab-run\\work\\results\\mock60\\dependency_coarse"
+      ],
+      "wall_seconds": 1.6,
+      "llm_calls": 148
+    }
+  ]
+}

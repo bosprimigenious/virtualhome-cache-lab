@@ -1,0 +1,5042 @@
+{
+  "task_id": "task_0031",
+  "instruction": "Clean the mug and put it in the cabinet",
+  "target_objects": [
+    "mug"
+  ],
+  "initial_graph": {
+    "nodes": [
+      {
+        "id": 1,
+        "class_name": "kitchen",
+        "states": [],
+        "properties": [],
+        "category": "Rooms"
+      },
+      {
+        "id": 2,
+        "class_name": "livingroom",
+        "states": [],
+        "properties": [],
+        "category": "Rooms"
+      },
+      {
+        "id": 3,
+        "class_name": "bedroom",
+        "states": [],
+        "properties": [],
+        "category": "Rooms"
+      },
+      {
+        "id": 4,
+        "class_name": "bathroom",
+        "states": [],
+        "properties": [],
+        "category": "Rooms"
+      },
+      {
+        "id": 5,
+        "class_name": "fridge",
+        "states": [
+          "OPEN"
+        ],
+        "properties": [
+          "CAN_OPEN"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 6,
+        "class_name": "microwave",
+        "states": [
+          "OPEN",
+          "ON"
+        ],
+        "properties": [
+          "CAN_OPEN",
+          "HAS_SWITCH"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 7,
+        "class_name": "cabinet",
+        "states": [
+          "OPEN"
+        ],
+        "properties": [
+          "CAN_OPEN"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 8,
+        "class_name": "cabinet",
+        "states": [
+          "CLOSED"
+        ],
+        "properties": [
+          "CAN_OPEN"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 9,
+        "class_name": "stove",
+        "states": [
+          "OFF"
+        ],
+        "properties": [
+          "HAS_SWITCH"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 10,
+        "class_name": "sink",
+        "states": [
+          "OFF"
+        ],
+        "properties": [
+          "HAS_SWITCH"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 11,
+        "class_name": "countertop",
+        "states": [],
+        "properties": [
+          "SURFACE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 12,
+        "class_name": "plate",
+        "states": [
+          "CLEAN"
+        ],
+        "properties": [
+          "GRABBABLE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 13,
+        "class_name": "plate",
+        "states": [
+          "CLEAN"
+        ],
+        "properties": [
+          "GRABBABLE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 14,
+        "class_name": "mug",
+        "states": [
+          "CLEAN"
+        ],
+        "properties": [
+          "GRABBABLE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 15,
+        "class_name": "bowl",
+        "states": [
+          "CLEAN"
+        ],
+        "properties": [
+          "GRABBABLE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 16,
+        "class_name": "knife",
+        "states": [
+          "CLEAN"
+        ],
+        "properties": [
+          "GRABBABLE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 17,
+        "class_name": "apple",
+        "states": [],
+        "properties": [
+          "GRABBABLE",
+          "EATABLE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 18,
+        "class_name": "bread",
+        "states": [],
+        "properties": [
+          "GRABBABLE",
+          "EATABLE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 19,
+        "class_name": "sofa",
+        "states": [],
+        "properties": [
+          "SURFACE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 20,
+        "class_name": "coffeetable",
+        "states": [],
+        "properties": [
+          "SURFACE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 21,
+        "class_name": "tv",
+        "states": [
+          "ON"
+        ],
+        "properties": [
+          "HAS_SWITCH"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 22,
+        "class_name": "bookshelf",
+        "states": [],
+        "properties": [
+          "SURFACE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 23,
+        "class_name": "book",
+        "states": [],
+        "properties": [
+          "GRABBABLE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 24,
+        "class_name": "book",
+        "states": [],
+        "properties": [
+          "GRABBABLE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 25,
+        "class_name": "remote",
+        "states": [],
+        "properties": [
+          "GRABBABLE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 26,
+        "class_name": "bed",
+        "states": [],
+        "properties": [
+          "SURFACE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 27,
+        "class_name": "nightstand",
+        "states": [],
+        "properties": [
+          "SURFACE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 28,
+        "class_name": "lamp",
+        "states": [
+          "ON"
+        ],
+        "properties": [
+          "HAS_SWITCH"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 29,
+        "class_name": "pillow",
+        "states": [],
+        "properties": [
+          "GRABBABLE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 30,
+        "class_name": "phone",
+        "states": [],
+        "properties": [
+          "GRABBABLE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 31,
+        "class_name": "toilet",
+        "states": [],
+        "properties": [],
+        "category": "Objects"
+      },
+      {
+        "id": 32,
+        "class_name": "sink",
+        "states": [
+          "OFF"
+        ],
+        "properties": [
+          "HAS_SWITCH"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 33,
+        "class_name": "shower",
+        "states": [
+          "OFF"
+        ],
+        "properties": [
+          "HAS_SWITCH"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 34,
+        "class_name": "towel",
+        "states": [],
+        "properties": [
+          "GRABBABLE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 35,
+        "class_name": "soap",
+        "states": [],
+        "properties": [
+          "GRABBABLE"
+        ],
+        "category": "Objects"
+      },
+      {
+        "id": 36,
+        "class_name": "character",
+        "states": [],
+        "properties": [],
+        "category": "Character"
+      }
+    ],
+    "edges": [
+      {
+        "from_id": 5,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 6,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 7,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 8,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 9,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 10,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 11,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 13,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 16,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 17,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 18,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 19,
+        "relation_type": "IN",
+        "to_id": 2
+      },
+      {
+        "from_id": 20,
+        "relation_type": "IN",
+        "to_id": 2
+      },
+      {
+        "from_id": 21,
+        "relation_type": "IN",
+        "to_id": 2
+      },
+      {
+        "from_id": 22,
+        "relation_type": "IN",
+        "to_id": 2
+      },
+      {
+        "from_id": 24,
+        "relation_type": "IN",
+        "to_id": 2
+      },
+      {
+        "from_id": 25,
+        "relation_type": "IN",
+        "to_id": 2
+      },
+      {
+        "from_id": 26,
+        "relation_type": "IN",
+        "to_id": 3
+      },
+      {
+        "from_id": 27,
+        "relation_type": "IN",
+        "to_id": 3
+      },
+      {
+        "from_id": 28,
+        "relation_type": "IN",
+        "to_id": 3
+      },
+      {
+        "from_id": 30,
+        "relation_type": "IN",
+        "to_id": 3
+      },
+      {
+        "from_id": 31,
+        "relation_type": "IN",
+        "to_id": 4
+      },
+      {
+        "from_id": 32,
+        "relation_type": "IN",
+        "to_id": 4
+      },
+      {
+        "from_id": 33,
+        "relation_type": "IN",
+        "to_id": 4
+      },
+      {
+        "from_id": 34,
+        "relation_type": "IN",
+        "to_id": 4
+      },
+      {
+        "from_id": 35,
+        "relation_type": "IN",
+        "to_id": 4
+      },
+      {
+        "from_id": 15,
+        "relation_type": "ON",
+        "to_id": 7
+      },
+      {
+        "from_id": 15,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 12,
+        "relation_type": "ON",
+        "to_id": 7
+      },
+      {
+        "from_id": 12,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 23,
+        "relation_type": "ON",
+        "to_id": 20
+      },
+      {
+        "from_id": 23,
+        "relation_type": "IN",
+        "to_id": 2
+      },
+      {
+        "from_id": 14,
+        "relation_type": "ON",
+        "to_id": 7
+      },
+      {
+        "from_id": 14,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 29,
+        "relation_type": "ON",
+        "to_id": 7
+      },
+      {
+        "from_id": 29,
+        "relation_type": "IN",
+        "to_id": 1
+      },
+      {
+        "from_id": 36,
+        "relation_type": "IN",
+        "to_id": 1
+      }
+    ]
+  },
+  "steps": [
+    {
+      "action": "[Walk] <kitchen>",
+      "graph": {
+        "nodes": [
+          {
+            "id": 1,
+            "class_name": "kitchen",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 2,
+            "class_name": "livingroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 3,
+            "class_name": "bedroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 4,
+            "class_name": "bathroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 5,
+            "class_name": "fridge",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 6,
+            "class_name": "microwave",
+            "states": [
+              "OPEN",
+              "ON"
+            ],
+            "properties": [
+              "CAN_OPEN",
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 7,
+            "class_name": "cabinet",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 8,
+            "class_name": "cabinet",
+            "states": [
+              "CLOSED"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 9,
+            "class_name": "stove",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 10,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 11,
+            "class_name": "countertop",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 12,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 13,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 14,
+            "class_name": "mug",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 15,
+            "class_name": "bowl",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 16,
+            "class_name": "knife",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 17,
+            "class_name": "apple",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 18,
+            "class_name": "bread",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 19,
+            "class_name": "sofa",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 20,
+            "class_name": "coffeetable",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 21,
+            "class_name": "tv",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 22,
+            "class_name": "bookshelf",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 23,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 24,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 25,
+            "class_name": "remote",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 26,
+            "class_name": "bed",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 27,
+            "class_name": "nightstand",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 28,
+            "class_name": "lamp",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 29,
+            "class_name": "pillow",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 30,
+            "class_name": "phone",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 31,
+            "class_name": "toilet",
+            "states": [],
+            "properties": [],
+            "category": "Objects"
+          },
+          {
+            "id": 32,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 33,
+            "class_name": "shower",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 34,
+            "class_name": "towel",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 35,
+            "class_name": "soap",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 36,
+            "class_name": "character",
+            "states": [],
+            "properties": [],
+            "category": "Character"
+          }
+        ],
+        "edges": [
+          {
+            "from_id": 5,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 6,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 7,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 8,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 9,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 10,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 11,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 13,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 16,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 17,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 18,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 19,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 20,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 21,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 22,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 24,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 25,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 26,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 27,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 28,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 30,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 31,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 32,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 33,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 34,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 35,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 15,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 15,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 12,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 12,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 23,
+            "relation_type": "ON",
+            "to_id": 20
+          },
+          {
+            "from_id": 23,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 14,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 14,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 29,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 29,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 36,
+            "relation_type": "IN",
+            "to_id": 1
+          }
+        ]
+      },
+      "gold": {
+        "location": {
+          "mug": {
+            "object": "mug",
+            "container": "cabinet",
+            "room": "kitchen"
+          }
+        },
+        "summary_slots": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OPEN ON in kitchen",
+          "cabinet": "OPEN in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "ON in bedroom"
+        }
+      }
+    },
+    {
+      "action": "[Grab] <mug>",
+      "graph": {
+        "nodes": [
+          {
+            "id": 1,
+            "class_name": "kitchen",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 2,
+            "class_name": "livingroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 3,
+            "class_name": "bedroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 4,
+            "class_name": "bathroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 5,
+            "class_name": "fridge",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 6,
+            "class_name": "microwave",
+            "states": [
+              "OPEN",
+              "ON"
+            ],
+            "properties": [
+              "CAN_OPEN",
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 7,
+            "class_name": "cabinet",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 8,
+            "class_name": "cabinet",
+            "states": [
+              "CLOSED"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 9,
+            "class_name": "stove",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 10,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 11,
+            "class_name": "countertop",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 12,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 13,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 14,
+            "class_name": "mug",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 15,
+            "class_name": "bowl",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 16,
+            "class_name": "knife",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 17,
+            "class_name": "apple",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 18,
+            "class_name": "bread",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 19,
+            "class_name": "sofa",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 20,
+            "class_name": "coffeetable",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 21,
+            "class_name": "tv",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 22,
+            "class_name": "bookshelf",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 23,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 24,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 25,
+            "class_name": "remote",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 26,
+            "class_name": "bed",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 27,
+            "class_name": "nightstand",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 28,
+            "class_name": "lamp",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 29,
+            "class_name": "pillow",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 30,
+            "class_name": "phone",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 31,
+            "class_name": "toilet",
+            "states": [],
+            "properties": [],
+            "category": "Objects"
+          },
+          {
+            "id": 32,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 33,
+            "class_name": "shower",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 34,
+            "class_name": "towel",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 35,
+            "class_name": "soap",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 36,
+            "class_name": "character",
+            "states": [],
+            "properties": [],
+            "category": "Character"
+          }
+        ],
+        "edges": [
+          {
+            "from_id": 5,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 6,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 7,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 8,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 9,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 10,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 11,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 13,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 16,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 17,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 18,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 19,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 20,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 21,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 22,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 24,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 25,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 26,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 27,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 28,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 30,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 31,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 32,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 33,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 34,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 35,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 15,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 15,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 12,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 12,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 23,
+            "relation_type": "ON",
+            "to_id": 20
+          },
+          {
+            "from_id": 23,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 14,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 29,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 29,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 36,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 36,
+            "relation_type": "HOLDS_RH",
+            "to_id": 14
+          }
+        ]
+      },
+      "gold": {
+        "location": {
+          "mug": {
+            "object": "mug",
+            "container": null,
+            "room": "kitchen"
+          }
+        },
+        "summary_slots": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OPEN ON in kitchen",
+          "cabinet": "OPEN in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "ON in bedroom"
+        }
+      }
+    },
+    {
+      "action": "[Walk] <kitchen>",
+      "graph": {
+        "nodes": [
+          {
+            "id": 1,
+            "class_name": "kitchen",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 2,
+            "class_name": "livingroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 3,
+            "class_name": "bedroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 4,
+            "class_name": "bathroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 5,
+            "class_name": "fridge",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 6,
+            "class_name": "microwave",
+            "states": [
+              "OPEN",
+              "ON"
+            ],
+            "properties": [
+              "CAN_OPEN",
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 7,
+            "class_name": "cabinet",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 8,
+            "class_name": "cabinet",
+            "states": [
+              "CLOSED"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 9,
+            "class_name": "stove",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 10,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 11,
+            "class_name": "countertop",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 12,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 13,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 14,
+            "class_name": "mug",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 15,
+            "class_name": "bowl",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 16,
+            "class_name": "knife",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 17,
+            "class_name": "apple",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 18,
+            "class_name": "bread",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 19,
+            "class_name": "sofa",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 20,
+            "class_name": "coffeetable",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 21,
+            "class_name": "tv",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 22,
+            "class_name": "bookshelf",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 23,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 24,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 25,
+            "class_name": "remote",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 26,
+            "class_name": "bed",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 27,
+            "class_name": "nightstand",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 28,
+            "class_name": "lamp",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 29,
+            "class_name": "pillow",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 30,
+            "class_name": "phone",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 31,
+            "class_name": "toilet",
+            "states": [],
+            "properties": [],
+            "category": "Objects"
+          },
+          {
+            "id": 32,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 33,
+            "class_name": "shower",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 34,
+            "class_name": "towel",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 35,
+            "class_name": "soap",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 36,
+            "class_name": "character",
+            "states": [],
+            "properties": [],
+            "category": "Character"
+          }
+        ],
+        "edges": [
+          {
+            "from_id": 5,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 6,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 7,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 8,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 9,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 10,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 11,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 13,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 16,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 17,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 18,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 19,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 20,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 21,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 22,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 24,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 25,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 26,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 27,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 28,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 30,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 31,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 32,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 33,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 34,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 35,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 15,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 15,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 12,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 12,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 23,
+            "relation_type": "ON",
+            "to_id": 20
+          },
+          {
+            "from_id": 23,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 14,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 29,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 29,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 36,
+            "relation_type": "HOLDS_RH",
+            "to_id": 14
+          },
+          {
+            "from_id": 36,
+            "relation_type": "IN",
+            "to_id": 1
+          }
+        ]
+      },
+      "gold": {
+        "location": {
+          "mug": {
+            "object": "mug",
+            "container": null,
+            "room": "kitchen"
+          }
+        },
+        "summary_slots": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OPEN ON in kitchen",
+          "cabinet": "OPEN in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "ON in bedroom"
+        }
+      }
+    },
+    {
+      "action": "[PutBack] <mug> <sink>",
+      "graph": {
+        "nodes": [
+          {
+            "id": 1,
+            "class_name": "kitchen",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 2,
+            "class_name": "livingroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 3,
+            "class_name": "bedroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 4,
+            "class_name": "bathroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 5,
+            "class_name": "fridge",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 6,
+            "class_name": "microwave",
+            "states": [
+              "OPEN",
+              "ON"
+            ],
+            "properties": [
+              "CAN_OPEN",
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 7,
+            "class_name": "cabinet",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 8,
+            "class_name": "cabinet",
+            "states": [
+              "CLOSED"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 9,
+            "class_name": "stove",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 10,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 11,
+            "class_name": "countertop",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 12,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 13,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 14,
+            "class_name": "mug",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 15,
+            "class_name": "bowl",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 16,
+            "class_name": "knife",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 17,
+            "class_name": "apple",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 18,
+            "class_name": "bread",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 19,
+            "class_name": "sofa",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 20,
+            "class_name": "coffeetable",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 21,
+            "class_name": "tv",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 22,
+            "class_name": "bookshelf",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 23,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 24,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 25,
+            "class_name": "remote",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 26,
+            "class_name": "bed",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 27,
+            "class_name": "nightstand",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 28,
+            "class_name": "lamp",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 29,
+            "class_name": "pillow",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 30,
+            "class_name": "phone",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 31,
+            "class_name": "toilet",
+            "states": [],
+            "properties": [],
+            "category": "Objects"
+          },
+          {
+            "id": 32,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 33,
+            "class_name": "shower",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 34,
+            "class_name": "towel",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 35,
+            "class_name": "soap",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 36,
+            "class_name": "character",
+            "states": [],
+            "properties": [],
+            "category": "Character"
+          }
+        ],
+        "edges": [
+          {
+            "from_id": 5,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 6,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 7,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 8,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 9,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 10,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 11,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 13,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 16,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 17,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 18,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 19,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 20,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 21,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 22,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 24,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 25,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 26,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 27,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 28,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 30,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 31,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 32,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 33,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 34,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 35,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 15,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 15,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 12,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 12,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 23,
+            "relation_type": "ON",
+            "to_id": 20
+          },
+          {
+            "from_id": 23,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 29,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 29,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 36,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 14,
+            "relation_type": "ON",
+            "to_id": 10
+          },
+          {
+            "from_id": 14,
+            "relation_type": "IN",
+            "to_id": 1
+          }
+        ]
+      },
+      "gold": {
+        "location": {
+          "mug": {
+            "object": "mug",
+            "container": "sink",
+            "room": "kitchen"
+          }
+        },
+        "summary_slots": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OPEN ON in kitchen",
+          "cabinet": "OPEN in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "ON in bedroom"
+        }
+      }
+    },
+    {
+      "action": "[SwitchOn] <sink>",
+      "graph": {
+        "nodes": [
+          {
+            "id": 1,
+            "class_name": "kitchen",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 2,
+            "class_name": "livingroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 3,
+            "class_name": "bedroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 4,
+            "class_name": "bathroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 5,
+            "class_name": "fridge",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 6,
+            "class_name": "microwave",
+            "states": [
+              "OPEN",
+              "ON"
+            ],
+            "properties": [
+              "CAN_OPEN",
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 7,
+            "class_name": "cabinet",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 8,
+            "class_name": "cabinet",
+            "states": [
+              "CLOSED"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 9,
+            "class_name": "stove",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 10,
+            "class_name": "sink",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 11,
+            "class_name": "countertop",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 12,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 13,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 14,
+            "class_name": "mug",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 15,
+            "class_name": "bowl",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 16,
+            "class_name": "knife",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 17,
+            "class_name": "apple",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 18,
+            "class_name": "bread",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 19,
+            "class_name": "sofa",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 20,
+            "class_name": "coffeetable",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 21,
+            "class_name": "tv",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 22,
+            "class_name": "bookshelf",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 23,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 24,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 25,
+            "class_name": "remote",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 26,
+            "class_name": "bed",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 27,
+            "class_name": "nightstand",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 28,
+            "class_name": "lamp",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 29,
+            "class_name": "pillow",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 30,
+            "class_name": "phone",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 31,
+            "class_name": "toilet",
+            "states": [],
+            "properties": [],
+            "category": "Objects"
+          },
+          {
+            "id": 32,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 33,
+            "class_name": "shower",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 34,
+            "class_name": "towel",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 35,
+            "class_name": "soap",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 36,
+            "class_name": "character",
+            "states": [],
+            "properties": [],
+            "category": "Character"
+          }
+        ],
+        "edges": [
+          {
+            "from_id": 5,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 6,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 7,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 8,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 9,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 10,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 11,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 13,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 16,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 17,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 18,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 19,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 20,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 21,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 22,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 24,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 25,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 26,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 27,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 28,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 30,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 31,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 32,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 33,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 34,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 35,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 15,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 15,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 12,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 12,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 23,
+            "relation_type": "ON",
+            "to_id": 20
+          },
+          {
+            "from_id": 23,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 29,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 29,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 36,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 14,
+            "relation_type": "ON",
+            "to_id": 10
+          },
+          {
+            "from_id": 14,
+            "relation_type": "IN",
+            "to_id": 1
+          }
+        ]
+      },
+      "gold": {
+        "location": {
+          "mug": {
+            "object": "mug",
+            "container": "sink",
+            "room": "kitchen"
+          }
+        },
+        "summary_slots": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OPEN ON in kitchen",
+          "cabinet": "OPEN in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "ON in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "ON in bedroom"
+        }
+      }
+    },
+    {
+      "action": "[SwitchOff] <sink>",
+      "graph": {
+        "nodes": [
+          {
+            "id": 1,
+            "class_name": "kitchen",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 2,
+            "class_name": "livingroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 3,
+            "class_name": "bedroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 4,
+            "class_name": "bathroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 5,
+            "class_name": "fridge",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 6,
+            "class_name": "microwave",
+            "states": [
+              "OPEN",
+              "ON"
+            ],
+            "properties": [
+              "CAN_OPEN",
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 7,
+            "class_name": "cabinet",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 8,
+            "class_name": "cabinet",
+            "states": [
+              "CLOSED"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 9,
+            "class_name": "stove",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 10,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 11,
+            "class_name": "countertop",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 12,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 13,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 14,
+            "class_name": "mug",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 15,
+            "class_name": "bowl",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 16,
+            "class_name": "knife",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 17,
+            "class_name": "apple",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 18,
+            "class_name": "bread",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 19,
+            "class_name": "sofa",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 20,
+            "class_name": "coffeetable",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 21,
+            "class_name": "tv",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 22,
+            "class_name": "bookshelf",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 23,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 24,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 25,
+            "class_name": "remote",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 26,
+            "class_name": "bed",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 27,
+            "class_name": "nightstand",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 28,
+            "class_name": "lamp",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 29,
+            "class_name": "pillow",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 30,
+            "class_name": "phone",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 31,
+            "class_name": "toilet",
+            "states": [],
+            "properties": [],
+            "category": "Objects"
+          },
+          {
+            "id": 32,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 33,
+            "class_name": "shower",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 34,
+            "class_name": "towel",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 35,
+            "class_name": "soap",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 36,
+            "class_name": "character",
+            "states": [],
+            "properties": [],
+            "category": "Character"
+          }
+        ],
+        "edges": [
+          {
+            "from_id": 5,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 6,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 7,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 8,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 9,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 10,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 11,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 13,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 16,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 17,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 18,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 19,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 20,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 21,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 22,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 24,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 25,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 26,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 27,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 28,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 30,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 31,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 32,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 33,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 34,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 35,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 15,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 15,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 12,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 12,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 23,
+            "relation_type": "ON",
+            "to_id": 20
+          },
+          {
+            "from_id": 23,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 29,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 29,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 36,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 14,
+            "relation_type": "ON",
+            "to_id": 10
+          },
+          {
+            "from_id": 14,
+            "relation_type": "IN",
+            "to_id": 1
+          }
+        ]
+      },
+      "gold": {
+        "location": {
+          "mug": {
+            "object": "mug",
+            "container": "sink",
+            "room": "kitchen"
+          }
+        },
+        "summary_slots": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OPEN ON in kitchen",
+          "cabinet": "OPEN in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "ON in bedroom"
+        }
+      }
+    },
+    {
+      "action": "[Grab] <mug>",
+      "graph": {
+        "nodes": [
+          {
+            "id": 1,
+            "class_name": "kitchen",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 2,
+            "class_name": "livingroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 3,
+            "class_name": "bedroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 4,
+            "class_name": "bathroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 5,
+            "class_name": "fridge",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 6,
+            "class_name": "microwave",
+            "states": [
+              "OPEN",
+              "ON"
+            ],
+            "properties": [
+              "CAN_OPEN",
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 7,
+            "class_name": "cabinet",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 8,
+            "class_name": "cabinet",
+            "states": [
+              "CLOSED"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 9,
+            "class_name": "stove",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 10,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 11,
+            "class_name": "countertop",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 12,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 13,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 14,
+            "class_name": "mug",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 15,
+            "class_name": "bowl",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 16,
+            "class_name": "knife",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 17,
+            "class_name": "apple",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 18,
+            "class_name": "bread",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 19,
+            "class_name": "sofa",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 20,
+            "class_name": "coffeetable",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 21,
+            "class_name": "tv",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 22,
+            "class_name": "bookshelf",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 23,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 24,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 25,
+            "class_name": "remote",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 26,
+            "class_name": "bed",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 27,
+            "class_name": "nightstand",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 28,
+            "class_name": "lamp",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 29,
+            "class_name": "pillow",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 30,
+            "class_name": "phone",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 31,
+            "class_name": "toilet",
+            "states": [],
+            "properties": [],
+            "category": "Objects"
+          },
+          {
+            "id": 32,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 33,
+            "class_name": "shower",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 34,
+            "class_name": "towel",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 35,
+            "class_name": "soap",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 36,
+            "class_name": "character",
+            "states": [],
+            "properties": [],
+            "category": "Character"
+          }
+        ],
+        "edges": [
+          {
+            "from_id": 5,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 6,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 7,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 8,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 9,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 10,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 11,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 13,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 16,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 17,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 18,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 19,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 20,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 21,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 22,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 24,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 25,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 26,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 27,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 28,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 30,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 31,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 32,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 33,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 34,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 35,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 15,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 15,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 12,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 12,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 23,
+            "relation_type": "ON",
+            "to_id": 20
+          },
+          {
+            "from_id": 23,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 29,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 29,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 36,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 14,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 36,
+            "relation_type": "HOLDS_RH",
+            "to_id": 14
+          }
+        ]
+      },
+      "gold": {
+        "location": {
+          "mug": {
+            "object": "mug",
+            "container": null,
+            "room": "kitchen"
+          }
+        },
+        "summary_slots": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OPEN ON in kitchen",
+          "cabinet": "OPEN in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "ON in bedroom"
+        }
+      }
+    },
+    {
+      "action": "[PutBack] <mug> <cabinet>",
+      "graph": {
+        "nodes": [
+          {
+            "id": 1,
+            "class_name": "kitchen",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 2,
+            "class_name": "livingroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 3,
+            "class_name": "bedroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 4,
+            "class_name": "bathroom",
+            "states": [],
+            "properties": [],
+            "category": "Rooms"
+          },
+          {
+            "id": 5,
+            "class_name": "fridge",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 6,
+            "class_name": "microwave",
+            "states": [
+              "OPEN",
+              "ON"
+            ],
+            "properties": [
+              "CAN_OPEN",
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 7,
+            "class_name": "cabinet",
+            "states": [
+              "OPEN"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 8,
+            "class_name": "cabinet",
+            "states": [
+              "CLOSED"
+            ],
+            "properties": [
+              "CAN_OPEN"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 9,
+            "class_name": "stove",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 10,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 11,
+            "class_name": "countertop",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 12,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 13,
+            "class_name": "plate",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 14,
+            "class_name": "mug",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 15,
+            "class_name": "bowl",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 16,
+            "class_name": "knife",
+            "states": [
+              "CLEAN"
+            ],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 17,
+            "class_name": "apple",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 18,
+            "class_name": "bread",
+            "states": [],
+            "properties": [
+              "GRABBABLE",
+              "EATABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 19,
+            "class_name": "sofa",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 20,
+            "class_name": "coffeetable",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 21,
+            "class_name": "tv",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 22,
+            "class_name": "bookshelf",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 23,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 24,
+            "class_name": "book",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 25,
+            "class_name": "remote",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 26,
+            "class_name": "bed",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 27,
+            "class_name": "nightstand",
+            "states": [],
+            "properties": [
+              "SURFACE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 28,
+            "class_name": "lamp",
+            "states": [
+              "ON"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 29,
+            "class_name": "pillow",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 30,
+            "class_name": "phone",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 31,
+            "class_name": "toilet",
+            "states": [],
+            "properties": [],
+            "category": "Objects"
+          },
+          {
+            "id": 32,
+            "class_name": "sink",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 33,
+            "class_name": "shower",
+            "states": [
+              "OFF"
+            ],
+            "properties": [
+              "HAS_SWITCH"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 34,
+            "class_name": "towel",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 35,
+            "class_name": "soap",
+            "states": [],
+            "properties": [
+              "GRABBABLE"
+            ],
+            "category": "Objects"
+          },
+          {
+            "id": 36,
+            "class_name": "character",
+            "states": [],
+            "properties": [],
+            "category": "Character"
+          }
+        ],
+        "edges": [
+          {
+            "from_id": 5,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 6,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 7,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 8,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 9,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 10,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 11,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 13,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 16,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 17,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 18,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 19,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 20,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 21,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 22,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 24,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 25,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 26,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 27,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 28,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 30,
+            "relation_type": "IN",
+            "to_id": 3
+          },
+          {
+            "from_id": 31,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 32,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 33,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 34,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 35,
+            "relation_type": "IN",
+            "to_id": 4
+          },
+          {
+            "from_id": 15,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 15,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 12,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 12,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 23,
+            "relation_type": "ON",
+            "to_id": 20
+          },
+          {
+            "from_id": 23,
+            "relation_type": "IN",
+            "to_id": 2
+          },
+          {
+            "from_id": 29,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 29,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 36,
+            "relation_type": "IN",
+            "to_id": 1
+          },
+          {
+            "from_id": 14,
+            "relation_type": "ON",
+            "to_id": 7
+          },
+          {
+            "from_id": 14,
+            "relation_type": "IN",
+            "to_id": 1
+          }
+        ]
+      },
+      "gold": {
+        "location": {
+          "mug": {
+            "object": "mug",
+            "container": "cabinet",
+            "room": "kitchen"
+          }
+        },
+        "summary_slots": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OPEN ON in kitchen",
+          "cabinet": "OPEN in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "ON in bedroom"
+        }
+      }
+    }
+  ]
+}

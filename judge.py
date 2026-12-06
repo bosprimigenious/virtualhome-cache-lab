@@ -1,6 +1,6 @@
 """Semantic equivalence judge for cached vs. recomputed answers.
 
-【学生任务】equivalent() 中的归一化与字段比较规则由你补全。
+【学生任务】equivalent() 中的归一化与字段比较规则由你补全。（已完成）
 
 真实模型的输出存在措辞波动："the plates" / "a Plate" / "refrigerator" / "fridge"
 可能指同一个东西。判定两条结果是否"语义等价"需要先做归一化，再逐字段比较。
@@ -20,6 +20,12 @@ _ALIAS = {
     "couch": "sofa",
     "television": "tv",
     "telly": "tv",
+    "living room": "livingroom",
+    "living_room": "livingroom",
+    "bed room": "bedroom",
+    "bath room": "bathroom",
+    "coffee table": "coffeetable",
+    "counter top": "countertop",
 }
 
 
@@ -43,18 +49,52 @@ def parse_json_loose(text: str) -> dict[str, Any]:
 
 
 def normalize_value(v: Any) -> str:
-    """TODO（学生实现）：把值归一化为可比较的规范形式。
+    """把值归一化为可比较的规范形式。
 
     至少考虑：大小写、首尾空白、冠词（the/a/an）、复数结尾、同义词表 _ALIAS。
     None 应归一化为一个稳定的占位符（如 "null"）。
     """
-    raise NotImplementedError("TODO: 实现值归一化")
+    if v is None:
+        return "null"
+    if not isinstance(v, str):
+        v = json.dumps(v, sort_keys=True)
+    s = v.casefold().strip()
+    for phrase, canon in _ALIAS.items():  # multi-word aliases inside a phrase
+        if " " in phrase or "_" in phrase:
+            s = re.sub(r"\b" + re.escape(phrase) + r"\b", canon, s)
+    # punctuation only separates words ("CLOSED, OFF" == "CLOSED OFF")
+    words = re.sub(r"[,;/|.:!?()\[\]\"']", " ", s).split()
+    words = [w for w in words if w not in _ARTICLES]
+    if not words or words in (["null"], ["none"]):
+        return "null"
+    words = [_ALIAS.get(_singular(w), _singular(w)) for w in words]
+    s = _ALIAS.get(" ".join(words), " ".join(words))
+    # word order carries no meaning in a state/location slot
+    return " ".join(sorted(s.split()))
+
+
+_ARTICLES = {"the", "a", "an"}
+
+
+def _singular(w: str) -> str:
+    if w.endswith("ies") and len(w) > 4:
+        return w[:-3] + "y"
+    if w.endswith("es") and w[:-2].endswith(("ch", "sh", "x", "z")):
+        return w[:-2]
+    if w.endswith("s") and len(w) > 3 and not w.endswith(("ss", "us", "is")):
+        return w[:-1]
+    return w
 
 
 def equivalent(answer: dict[str, Any], reference: dict[str, Any]) -> bool:
-    """TODO（学生实现）：判定两条结构化结果是否语义等价。
+    """判定两条结构化结果是否语义等价（键并集逐字段比较归一化结果）。
 
     提示：对两个字典的键集合并集逐字段比较 normalize_value 的结果；
     两个空字典视为等价，一空一非空视为不等价。
     """
-    raise NotImplementedError("TODO: 实现语义等价判定")
+    if not answer and not reference:
+        return True
+    if not answer or not reference:
+        return False
+    return all(normalize_value(answer.get(key)) == normalize_value(reference.get(key))
+               for key in set(answer) | set(reference))

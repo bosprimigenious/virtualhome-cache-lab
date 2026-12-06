@@ -1,0 +1,7 @@
+strategy,granularity,backend,total_events,reuse_events,compute_events,eval_events,invalidate_events,valid_reuse,stale_reuse,valid_reuse_rate,stale_reuse_rate,llm_calls,llm_latency_total,llm_latency_avg,missed_invalidation_count,spurious_invalidation_count,invalidation_events
+dependency,coarse,mock,613,332,148,0,133,212,120,0.6385542168674698,0.3614457831325301,148,7.4,0.05,120,133,133
+dependency,fine,mock,634,284,196,0,154,284,0,1.0,0.0,196,9.8,0.05,0,154,154
+fixed-k10,fine,mock,480,397,83,0,0,195,202,0.491183879093199,0.5088161209068011,83,4.15,0.05,202,0,0
+fixed-k3,fine,mock,480,297,183,0,0,207,90,0.696969696969697,0.30303030303030304,183,9.15,0.05,90,0,0
+fixed-k5,fine,mock,480,356,124,0,0,198,158,0.5561797752808989,0.4438202247191011,124,6.2,0.05,158,0,0
+none,fine,mock,480,0,480,0,0,0,0,0.0,0.0,480,24.0,0.05,0,0,0
