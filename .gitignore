@@ -1,2 +1,4 @@
 __pycache__/
 .pytest_cache/
+# 汇报幻灯片只留在本地
+slides/
