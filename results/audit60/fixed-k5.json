@@ -1,0 +1,503 @@
+{
+  "config": "fixed_k5_fine",
+  "data_dir": "data60",
+  "llm_calls": 124,
+  "counts": {
+    "correct_retention": {
+      "location": 59,
+      "summary": 139,
+      "total": 198
+    },
+    "missed_invalidation": {
+      "location": 107,
+      "summary": 51,
+      "total": 158
+    },
+    "correct_invalidation": {
+      "location": 27,
+      "summary": 14,
+      "total": 41
+    },
+    "false_invalidation": {
+      "location": 10,
+      "summary": 31,
+      "total": 41
+    }
+  },
+  "examples": {
+    "missed_invalidation": [
+      {
+        "step": 4,
+        "task_id": "task_0000",
+        "action": "[PutBack] <plate> <cabinet>",
+        "key": [
+          "location",
+          "plate"
+        ],
+        "created_step": 1,
+        "cached": {
+          "object": "plate",
+          "container": null,
+          "room": "bedroom"
+        },
+        "gold_now": {
+          "object": "plate",
+          "container": "cabinet",
+          "room": "kitchen"
+        }
+      },
+      {
+        "step": 4,
+        "task_id": "task_0000",
+        "action": "[PutBack] <plate> <cabinet>",
+        "key": [
+          "summary"
+        ],
+        "created_step": 1,
+        "cached": {
+          "fridge": "CLOSED in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "OFF in livingroom",
+          "plate": "CLEAN in bedroom",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        },
+        "gold_now": {
+          "fridge": "CLOSED in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "OFF in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        }
+      },
+      {
+        "step": 5,
+        "task_id": "task_0001",
+        "action": "[Walk] <kitchen>",
+        "key": [
+          "summary"
+        ],
+        "created_step": 1,
+        "cached": {
+          "fridge": "CLOSED in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "OFF in livingroom",
+          "plate": "CLEAN in bedroom",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        },
+        "gold_now": {
+          "fridge": "CLOSED in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "OFF in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        }
+      },
+      {
+        "step": 8,
+        "task_id": "task_0002",
+        "action": "[SwitchOn] <tv>",
+        "key": [
+          "summary"
+        ],
+        "created_step": 6,
+        "cached": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "OFF in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        },
+        "gold_now": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        }
+      },
+      {
+        "step": 9,
+        "task_id": "task_0003",
+        "action": "[Walk] <kitchen>",
+        "key": [
+          "summary"
+        ],
+        "created_step": 6,
+        "cached": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "OFF in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        },
+        "gold_now": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        }
+      },
+      {
+        "step": 10,
+        "task_id": "task_0003",
+        "action": "[Grab] <plate>",
+        "key": [
+          "location",
+          "plate"
+        ],
+        "created_step": 9,
+        "cached": {
+          "object": "plate",
+          "container": "cabinet",
+          "room": "kitchen"
+        },
+        "gold_now": {
+          "object": "plate",
+          "container": null,
+          "room": "kitchen"
+        }
+      },
+      {
+        "step": 10,
+        "task_id": "task_0003",
+        "action": "[Grab] <plate>",
+        "key": [
+          "summary"
+        ],
+        "created_step": 6,
+        "cached": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "OFF in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        },
+        "gold_now": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        }
+      },
+      {
+        "step": 11,
+        "task_id": "task_0003",
+        "action": "[Walk] <kitchen>",
+        "key": [
+          "location",
+          "plate"
+        ],
+        "created_step": 9,
+        "cached": {
+          "object": "plate",
+          "container": "cabinet",
+          "room": "kitchen"
+        },
+        "gold_now": {
+          "object": "plate",
+          "container": null,
+          "room": "kitchen"
+        }
+      }
+    ],
+    "false_invalidation": [
+      {
+        "step": 16,
+        "task_id": "task_0003",
+        "action": "[PutBack] <plate> <cabinet>",
+        "key": [
+          "summary"
+        ],
+        "created_step": 11,
+        "cached": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        },
+        "gold_now": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        }
+      },
+      {
+        "step": 21,
+        "task_id": "task_0005",
+        "action": "[Walk] <kitchen>",
+        "key": [
+          "location",
+          "fridge"
+        ],
+        "created_step": 5,
+        "cached": {
+          "object": "fridge",
+          "container": null,
+          "room": "kitchen"
+        },
+        "gold_now": {
+          "object": "fridge",
+          "container": null,
+          "room": "kitchen"
+        }
+      },
+      {
+        "step": 21,
+        "task_id": "task_0005",
+        "action": "[Walk] <kitchen>",
+        "key": [
+          "summary"
+        ],
+        "created_step": 16,
+        "cached": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        },
+        "gold_now": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        }
+      },
+      {
+        "step": 23,
+        "task_id": "task_0006",
+        "action": "[Walk] <livingroom>",
+        "key": [
+          "location",
+          "tv"
+        ],
+        "created_step": 7,
+        "cached": {
+          "object": "tv",
+          "container": null,
+          "room": "livingroom"
+        },
+        "gold_now": {
+          "object": "tv",
+          "container": null,
+          "room": "livingroom"
+        }
+      },
+      {
+        "step": 26,
+        "task_id": "task_0007",
+        "action": "[Grab] <plate>",
+        "key": [
+          "summary"
+        ],
+        "created_step": 21,
+        "cached": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        },
+        "gold_now": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        }
+      },
+      {
+        "step": 31,
+        "task_id": "task_0007",
+        "action": "[Grab] <plate>",
+        "key": [
+          "summary"
+        ],
+        "created_step": 26,
+        "cached": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        },
+        "gold_now": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        }
+      },
+      {
+        "step": 36,
+        "task_id": "task_0008",
+        "action": "[PutBack] <mug> <countertop>",
+        "key": [
+          "summary"
+        ],
+        "created_step": 31,
+        "cached": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        },
+        "gold_now": {
+          "fridge": "OPEN in kitchen",
+          "microwave": "OFF CLOSED in kitchen",
+          "cabinet": "CLOSED in kitchen",
+          "stove": "OFF in kitchen",
+          "sink": "OFF in kitchen",
+          "tv": "ON in livingroom",
+          "plate": "CLEAN in kitchen",
+          "mug": "CLEAN in kitchen",
+          "book": "IDLE in livingroom",
+          "towel": "IDLE in bathroom",
+          "lamp": "OFF in bedroom"
+        }
+      },
+      {
+        "step": 39,
+        "task_id": "task_0010",
+        "action": "[Walk] <livingroom>",
+        "key": [
+          "location",
+          "tv"
+        ],
+        "created_step": 23,
+        "cached": {
+          "object": "tv",
+          "container": null,
+          "room": "livingroom"
+        },
+        "gold_now": {
+          "object": "tv",
+          "container": null,
+          "room": "livingroom"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "config": "dependency_fine",
+  "data_dir": "data60",
+  "llm_calls": 196,
+  "counts": {
+    "correct_retention": {
+      "location": 98,
+      "summary": 186,
+      "total": 284
+    },
+    "missed_invalidation": {
+      "location": 0,
+      "summary": 0,
+      "total": 0
+    },
+    "correct_invalidation": {
+      "location": 79,
+      "summary": 49,
+      "total": 128
+    },
+    "false_invalidation": {
+      "location": 26,
+      "summary": 0,
+      "total": 26
+    }
+  },
+  "examples": {
+    "missed_invalidation": [],
+    "false_invalidation": [
+      {
+        "step": 2,
+        "task_id": "task_0000",
+        "action": "[Grab] <plate>",
+        "key": [
+          "location",
+          "plate"
+        ],
+        "created_step": 1,
+        "cached": {
+          "object": "plate",
+          "container": null,
+          "room": "bedroom"
+        },
+        "gold_now": {
+          "object": "plate",
+          "container": null,
+          "room": "bedroom"
+        }
+      },
+      {
+        "step": 3,
+        "task_id": "task_0000",
+        "action": "[Walk] <kitchen>",
+        "key": [
+          "location",
+          "plate"
+        ],
+        "created_step": 2,
+        "cached": {
+          "object": "plate",
+          "container": null,
+          "room": "bedroom"
+        },
+        "gold_now": {
+          "object": "plate",
+          "container": null,
+          "room": "bedroom"
+        }
+      },
+      {
+        "step": 18,
+        "task_id": "task_0004",
+        "action": "[Grab] <plate>",
+        "key": [
+          "location",
+          "plate"
+        ],
+        "created_step": 17,
+        "cached": {
+          "object": "plate",
+          "container": null,
+          "room": "bathroom"
+        },
+        "gold_now": {
+          "object": "plate",
+          "container": null,
+          "room": "bathroom"
+        }
+      },
+      {
+        "step": 19,
+        "task_id": "task_0004",
+        "action": "[Walk] <kitchen>",
+        "key": [
+          "location",
+          "plate"
+        ],
+        "created_step": 18,
+        "cached": {
+          "object": "plate",
+          "container": null,
+          "room": "bathroom"
+        },
+        "gold_now": {
+          "object": "plate",
+          "container": null,
+          "room": "bathroom"
+        }
+      },
+      {
+        "step": 34,
+        "task_id": "task_0008",
+        "action": "[Grab] <mug>",
+        "key": [
+          "location",
+          "mug"
+        ],
+        "created_step": 33,
+        "cached": {
+          "object": "mug",
+          "container": null,
+          "room": "kitchen"
+        },
+        "gold_now": {
+          "object": "mug",
+          "container": null,
+          "room": "kitchen"
+        }
+      },
+      {
+        "step": 42,
+        "task_id": "task_0011",
+        "action": "[Grab] <bowl>",
+        "key": [
+          "location",
+          "bowl"
+        ],
+        "created_step": 41,
+        "cached": {
+          "object": "bowl",
+          "container": null,
+          "room": "kitchen"
+        },
+        "gold_now": {
+          "object": "bowl",
+          "container": null,
+          "room": "kitchen"
+        }
+      },
+      {
+        "step": 50,
+        "task_id": "task_0012",
+        "action": "[Grab] <pillow>",
+        "key": [
+          "location",
+          "pillow"
+        ],
+        "created_step": 49,
+        "cached": {
+          "object": "pillow",
+          "container": null,
+          "room": "livingroom"
+        },
+        "gold_now": {
+          "object": "pillow",
+          "container": null,
+          "room": "livingroom"
+        }
+      },
+      {
+        "step": 51,
+        "task_id": "task_0012",
+        "action": "[Walk] <bedroom>",
+        "key": [
+          "location",
+          "pillow"
+        ],
+        "created_step": 50,
+        "cached": {
+          "object": "pillow",
+          "container": null,
+          "room": "livingroom"
+        },
+        "gold_now": {
+          "object": "pillow",
+          "container": null,
+          "room": "livingroom"
+        }
+      }
+    ]
+  }
+}
